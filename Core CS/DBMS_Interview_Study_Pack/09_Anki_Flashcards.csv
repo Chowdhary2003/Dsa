@@ -1,0 +1,63 @@
+﻿Front,Back,Tags
+What is a DBMS?,"Software for storing, querying, securing, and managing data, including integrity, concurrency, and recovery.",DBMS::Foundations
+DBMS vs. RDBMS?,"An RDBMS is a DBMS based on relations/tables, keys, and the relational model.",DBMS::Foundations
+Schema vs. instance?,Schema is the design; instance is the data at a particular time.,DBMS::Foundations
+Three-schema architecture?,"External/view, conceptual/logical, and internal/physical levels.",DBMS::Foundations
+Data independence?,Change one schema level while minimizing changes to the level above it.,DBMS::Foundations
+Super key vs. candidate key?,A candidate key is a minimal super key.,DBMS::Keys
+Primary vs. alternate key?,Primary is the selected candidate key; alternate is another candidate key.,DBMS::Keys
+Can a foreign key be `NULL`?,"Yes, unless declared `NOT NULL`.",DBMS::Keys
+What is a composite key?,A key made from multiple columns.,DBMS::Keys
+What is an ER model?,"A conceptual model of entities, attributes, and relationships.",DBMS::Modeling
+How do you map M:N to tables?,Create a junction table with foreign keys to both entities.,DBMS::Modeling
+What is a functional dependency?,`X → Y` means X determines Y.,DBMS::Dependencies
+Armstrong's axioms?,"Reflexivity, augmentation, and transitivity.",DBMS::Dependencies
+Attribute closure?,All attributes derivable from a set under the given FDs.,DBMS::Dependencies
+Why normalize?,"Reduce redundancy and insert, update, and delete anomalies.",DBMS::Normalization
+Define 1NF.,Each cell contains a single atomic value; no repeating groups.,DBMS::Normalization
+Define 2NF.,1NF plus every non-prime attribute fully depends on every candidate key; no partial dependency.,DBMS::Normalization
+Define 3NF.,"For every non-trivial `X → A`, X is a super key or A is prime.",DBMS::Normalization
+Define BCNF.,Every determinant of a non-trivial FD is a super key.,DBMS::Normalization
+Define 4NF.,Every non-trivial multivalued dependency has a super-key determinant.,DBMS::Normalization
+Partial vs. transitive dependency?,Partial depends on part of a composite candidate key; transitive is an indirect dependency through another attribute set.,DBMS::Normalization
+What is denormalization?,"Deliberately add controlled redundancy to improve reads, at the cost of write complexity.",DBMS::Normalization
+DDL vs. DML?,DDL defines objects; DML changes table data.,DBMS::SQL
+`WHERE` vs. `HAVING`?,`WHERE` filters rows; `HAVING` filters groups.,DBMS::SQL
+`GROUP BY` vs. `DISTINCT`?,"`GROUP BY` forms groups, commonly for aggregates; `DISTINCT` removes duplicate selected rows.",DBMS::SQL
+`INNER` vs. `LEFT JOIN`?,`INNER` returns matches; `LEFT` preserves every left-side row.,DBMS::SQL
+What is a self join?,"A table joined to itself, often to represent relationships such as employee and manager.",DBMS::SQL
+Why can a `LEFT JOIN` behave like an inner join?,A right-table predicate in `WHERE` can filter out the `NULL`-extended rows.,DBMS::SQL
+`UNION` vs. `UNION ALL`?,`UNION` removes duplicate result rows; `UNION ALL` preserves them.,DBMS::SQL
+What is a subquery?,A query nested inside another SQL statement.,DBMS::SQL
+What is a CTE?,A named query component defined with `WITH`; it can also be recursive.,DBMS::SQL
+What is a window function?,A function over related rows that preserves individual result rows.,DBMS::SQL
+`ROW_NUMBER` vs. `RANK` vs. `DENSE_RANK`?,Unique sequence vs. ties with gaps vs. ties without gaps.,DBMS::SQL
+How do you find the Nth highest distinct salary?,"Use `DENSE_RANK()` ordered by salary descending, then filter to rank N.",DBMS::SQL
+What is a view?,A named query exposed like a virtual table.,DBMS::SQL
+What is a trigger?,Database code automatically run in response to a defined event.,DBMS::SQL
+`DELETE` vs. `TRUNCATE` vs. `DROP`?,Delete rows; empty the table; remove the table object. Rollback and other details vary by DBMS.,DBMS::SQL
+How do you find duplicate values?,`GROUP BY` the value and use `HAVING COUNT(*) > 1`.,DBMS::SQL
+What is a transaction?,A logical unit of database work that commits or is rolled back.,DBMS::Transactions
+Expand ACID.,"Atomicity, Consistency, Isolation, Durability.",DBMS::Transactions
+Transaction states?,"Active, partially committed, committed, failed, and aborted (textbook model).",DBMS::Transactions
+What is a schedule?,The order of operations from concurrent transactions.,DBMS::Concurrency
+What is serializability?,A concurrent schedule has the same effect as some serial order.,DBMS::Concurrency
+How do you test conflict serializability?,Build a precedence graph; acyclic means conflict-serializable.,DBMS::Concurrency
+Conflict vs. view serializability?,View serializability is more general; conflict serializability is easier to test.,DBMS::Concurrency
+What is 2PL?,A growing lock-acquisition phase followed by a shrinking lock-release phase.,DBMS::Concurrency
+Does 2PL prevent deadlocks?,"No. It ensures conflict serializability, not deadlock-freedom.",DBMS::Concurrency
+Strict vs. rigorous 2PL?,Strict holds exclusive locks until commit/abort; rigorous holds all locks.,DBMS::Concurrency
+Shared vs. exclusive lock?,Shared is compatible with other shared locks; exclusive conflicts with both modes.,DBMS::Concurrency
+What is a dirty read?,Reading another transaction's uncommitted data.,DBMS::Concurrency
+Non-repeatable vs. phantom read?,Changed value for the same row vs. changed set of rows matching a predicate.,DBMS::Concurrency
+What is MVCC?,Managing row versions so transactions can read snapshots while writes are coordinated.,DBMS::Concurrency
+What is WAL?,"Logging changes before corresponding data pages are written, supporting recovery.",DBMS::Recovery
+What is an index?,An auxiliary structure that helps locate rows without a full table scan.,DBMS::Indexing
+Why not index every column?,"Indexes consume space and add work to inserts, updates, and deletes.",DBMS::Indexing
+B-tree vs. B+ tree?,B+ tree stores data entries at leaves and links leaves for ordered traversal; details vary by implementation.,DBMS::Indexing
+Clustered vs. non-clustered?,Clustered defines row organization in supporting engines; secondary indexes are separate structures.,DBMS::Indexing
+What does `EXPLAIN` do?,Shows the optimizer's planned query execution strategy.,DBMS::Performance
+Sharding vs. replication?,Sharding partitions data; replication copies data.,DBMS::Distributed
+What does CAP describe?,Consistency/availability trade-offs during network partitions in distributed systems.,DBMS::Distributed
+What is BASE?,"Basically Available, Soft state, Eventually consistent.",DBMS::Distributed
+MySQL vs. NoSQL?,MySQL is relational; NoSQL is a category of non-relational data stores.,DBMS::Database_choice

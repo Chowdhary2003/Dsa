@@ -1,0 +1,52 @@
+Front,Back,Tags
+1. What is OOP?,A paradigm that organises software around objects combining state and behaviour.,oop p1 foundations
+2. Class vs. object?,A class defines a type; an object is a runtime instance of that type.,oop p1 foundations
+"3. What are state, behaviour, and identity?",State is the current data; behaviour is the operations; identity distinguishes one object from another.,oop p1 foundations
+4. Name the four pillars.,"Encapsulation, abstraction, inheritance, and polymorphism.",oop p1 foundations
+5. What is encapsulation?,Bundling state with the operations that manage it and controlling access to preserve invariants.,oop p1 foundations
+6. What is abstraction?,Exposing an essential contract while hiding implementation complexity.,oop p1 foundations
+7. Abstraction vs. encapsulation?,Abstraction simplifies the outside view; encapsulation protects and controls the inside state.,oop p1 foundations
+8. What is inheritance?,Deriving a specialised type from a base type to reuse or specialise behaviour when the “is-a” relationship is valid.,oop p1 foundations
+9. What is polymorphism?,Using a common type or contract while different implementations supply the behaviour.,oop p1 foundations
+10. What is the diamond problem?,Ambiguity in a multiple-inheritance hierarchy when a class reaches the same base member or state through multiple paths.,oop p1 foundations
+11. Association vs. aggregation vs. composition?,General relationship; weak whole–part where the part can exist independently; strong whole–part ownership where the whole controls the part's lifecycle in the model.,oop p1 foundations
+12. What does composition over inheritance mean?,Prefer collaborating with replaceable objects for “has-a” relationships; use inheritance for genuine substitutable “is-a” relationships.,oop p1 foundations
+13. What is method overloading?,Same method name with different parameter lists; Java selects the applicable overload at compile time.,oop p1 polymorphism dispatch
+14. Can methods be overloaded by return type alone in Java?,No. The parameter list must differ.,oop p1 polymorphism dispatch
+15. What is method overriding?,A subclass provides a compatible implementation of an inherited instance method; runtime dispatch selects it for the actual object.,oop p1 polymorphism dispatch
+16. Overloading vs. overriding?,Overloading changes the parameter list and is selected at compile time; overriding specialises an inherited method and uses runtime dispatch.,oop p1 polymorphism dispatch
+17. What is a covariant return type?,An overriding method returns a more specific reference type than the parent method.,oop p1 polymorphism dispatch
+18. What happens to visibility and checked exceptions when overriding?,Visibility cannot be reduced; an override cannot add broader checked exceptions than the parent method allows.,oop p1 polymorphism dispatch
+"19. Can static, private, or final methods be overridden?",No. Static methods are hidden; private methods are not inherited as overridable members; final methods explicitly prohibit overriding.,oop p1 polymorphism dispatch
+20. What is dynamic dispatch?,Runtime selection of the overridden instance method based on the actual object's class.,oop p1 polymorphism dispatch
+21. What is a vtable?,A common implementation structure used to help dispatch virtual methods; it is not mandated by the Java specification.,oop p1 polymorphism dispatch
+22. Field hiding vs. method overriding?,Field access is resolved using the compile-time reference type; overridden instance-method calls use runtime dispatch.,oop p1 polymorphism dispatch
+23. Abstract class vs. interface?,"An abstract class can have constructors, instance state, and shared implementation. An interface defines a capability or contract and supports multiple implementation by a class.",java p2 language object-semantics
+24. Can an abstract class be instantiated directly?,No. It can be a reference type for an instance of a concrete subclass.,java p2 language object-semantics
+25. Can a Java interface have method bodies?,"Yes. Modern interfaces can have default and static methods, plus private helper methods.",java p2 language object-semantics
+26. What is a default constructor?,The compiler-generated no-argument constructor supplied only when the class declares no constructor.,java p2 language object-semantics
+27. Are constructors inherited or overridden?,No. Constructors are not inherited and cannot be overridden; a child constructor can call a parent constructor with `super(...)`.,java p2 language object-semantics
+28. `this()` vs. `super()`?,`this(...)` calls another constructor in the same class; `super(...)` calls a superclass constructor.,java p2 language object-semantics
+29. What does `static` mean?,The member belongs to the class rather than to each individual instance.,java p2 language object-semantics
+"30. What does `final` mean for a variable, method, and class?",A variable can be assigned once; a method cannot be overridden; a class cannot be subclassed. A final object reference may still refer to a mutable object.,java p2 language object-semantics
+31. What are Java's access levels?,"`private`, package-private (no modifier), `protected`, and `public`.",java p2 language object-semantics
+32. Is Java pass-by-value or pass-by-reference?,"Always pass-by-value. For an object argument, the copied value is the reference.",java p2 language object-semantics
+33. `==` vs. `.equals()`?,"For primitives, `==` compares values; for object references, it compares identity. `.equals()` checks logical equality as implemented by the class.",java p2 language object-semantics
+34. Why override `equals()` and `hashCode()` together?,Equal objects must have equal hash codes so hash-based collections can find keys/elements consistently. The reverse is not required because collisions are possible.,java p2 language object-semantics
+35. Shallow copy vs. deep copy?,A shallow copy shares nested referenced objects; a deep copy duplicates the relevant nested mutable objects.,java p2 language object-semantics
+36. How do you design an immutable class?,"Use private final fields, initialise them fully, avoid setters, prevent exposing mutable internals with defensive copies, and do not let `this` escape during construction.",java p2 language object-semantics
+37. Checked vs. unchecked exceptions?,Checked exceptions must be caught or declared; unchecked exceptions (`RuntimeException` and subclasses) do not have that compiler requirement.,java p2 runtime apis
+38. `throw` vs. `throws`?,`throw` actually throws an exception object; `throws` declares what a method may propagate.,java p2 runtime apis
+39. Why use try-with-resources?,"It automatically closes resources that implement `AutoCloseable`, including when an exception occurs.",java p2 runtime apis
+40. Does garbage collection close files or sockets?,No. GC reclaims memory for unreachable objects; external resources need explicit cleanup.,java p2 runtime apis
+41. `ArrayList` vs. `LinkedList`?,`ArrayList` is a resizable array with O(1) indexed access and is the usual default. `LinkedList` has O(n) indexed access; insertion/removal is O(1) only after the target node is known.,java p2 runtime apis
+42. `HashMap` vs. `ConcurrentHashMap`?,`HashMap` is not thread-safe and allows a null key/value. `ConcurrentHashMap` supports concurrent access and allows neither null keys nor null values.,java p2 runtime apis
+43. `StringBuilder` vs. `StringBuffer`?,Both are mutable. `StringBuilder` is unsynchronised; `StringBuffer` is synchronised.,java p2 runtime apis
+44. What is coupling?,"The degree of dependency between components. Aim for deliberate, low coupling.",design p3 principles patterns cross-language
+45. What is cohesion?,How closely related the responsibilities within a component are. Aim for high cohesion.,design p3 principles patterns cross-language
+46. Expand SOLID.,"Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion.",design p3 principles patterns cross-language
+47. What is Singleton?,"A pattern intended to provide one shared instance within a defined scope. It can introduce global state and hidden dependencies, so use it selectively.",design p3 principles patterns cross-language
+48. What is Factory?,A pattern that encapsulates object-creation decisions so callers do not need to select concrete classes directly.,design p3 principles patterns cross-language
+49. What is Observer?,A pattern where subscribers/listeners are notified when a subject or event source changes.,design p3 principles patterns cross-language
+50. What is Strategy?,A pattern that makes an algorithm or behaviour interchangeable behind a common contract.,design p3 principles patterns cross-language
+51. How does Java differ from C++ in inheritance and cleanup?,Java classes have single class inheritance and garbage-collected object memory; C++ supports multiple class inheritance and destructors/RAII-based lifetime management.,design p3 principles patterns cross-language
