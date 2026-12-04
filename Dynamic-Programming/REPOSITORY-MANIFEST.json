@@ -1,0 +1,41 @@
+{
+  "source_archive": "Dsa Dp.zip",
+  "problem_count": 72,
+  "solution_count": 72,
+  "categories": {
+    "01-one-dimensional-dp": {
+      "title": "One-dimensional DP and linear state",
+      "count": 9
+    },
+    "02-knapsack-and-partition": {
+      "title": "Knapsack, subset sum, and partition DP",
+      "count": 9
+    },
+    "03-lis-and-sequence-dp": {
+      "title": "LIS and sequence DP",
+      "count": 8
+    },
+    "04-string-dp": {
+      "title": "String DP and subsequence DP",
+      "count": 14
+    },
+    "05-grid-and-matrix-dp": {
+      "title": "Grid and matrix DP",
+      "count": 9
+    },
+    "06-interval-and-counting-dp": {
+      "title": "Interval, range, and counting DP",
+      "count": 10
+    },
+    "07-stock-state-machines": {
+      "title": "Stock DP and state machines",
+      "count": 6
+    },
+    "08-adjacent-greedy-graph-and-parsing": {
+      "title": "Scheduling, greedy, graph search, and parsing",
+      "count": 7
+    }
+  },
+  "canonical_selection": "final C++ code block in each original note",
+  "code_test_scope": "C++17 syntax smoke test only"
+}
