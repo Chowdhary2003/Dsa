@@ -1,0 +1,137 @@
+{
+  "source_archive": "Dsa BST.zip",
+  "source_problem_notes": 26,
+  "preservation": "Each original problem-note file is copied byte-for-byte; see sha256 for verification.",
+  "files": [
+    {
+      "original_name": "Search in a Binary Search Tree.md",
+      "path": "01_Core_Operations/Search in a Binary Search Tree.md",
+      "sha256": "856c585b02d606688d0136b102be5be071c9eb2f112fbaa2aaa1ae2fc4fc4774"
+    },
+    {
+      "original_name": "Find min.md",
+      "path": "01_Core_Operations/Find min.md",
+      "sha256": "27b851bcdc424eeab01c491fccfc6123cf731016bbd8d332665fa1c205defb0a"
+    },
+    {
+      "original_name": "Find max.md",
+      "path": "01_Core_Operations/Find max.md",
+      "sha256": "968ec8f09b15d601ee4be220fd16afcc33e2101f1c86ce46b162be97ffd5bd5f"
+    },
+    {
+      "original_name": "Ceil in BST.md",
+      "path": "01_Core_Operations/Ceil in BST.md",
+      "sha256": "ea4d349c6201552e1d1414f480c1508ea747205ed902dd89ef3a743825cd1087"
+    },
+    {
+      "original_name": "Floor in BST.md",
+      "path": "01_Core_Operations/Floor in BST.md",
+      "sha256": "346c0948b8fd90bc74b54179f44cc3f243b5c711f1c35f6f35e1512b21157da5"
+    },
+    {
+      "original_name": "Insert into a Binary Search Tree.md",
+      "path": "01_Core_Operations/Insert into a Binary Search Tree.md",
+      "sha256": "73c444ed136b7f76ed2913f65d3b336a287a15ef5df6647cdf682065ca234d5f"
+    },
+    {
+      "original_name": "Delete Node in a BST.md",
+      "path": "01_Core_Operations/Delete Node in a BST.md",
+      "sha256": "9c96acf949c8a09515489faa85204f4fdee474f75bf8cc9448b1ef6723d1908d"
+    },
+    {
+      "original_name": "Delete the node with value 'K'.md",
+      "path": "01_Core_Operations/Delete the node with value 'K'.md",
+      "sha256": "b4f773ce7832cf4e38758f06a734c7c234771037d7917191dff8e677bcf09923"
+    },
+    {
+      "original_name": "Binary Search Tree Iterator.md",
+      "path": "02_Order_Statistics_and_Traversal/Binary Search Tree Iterator.md",
+      "sha256": "e9ea32c85d0d399ad2e5280c285fdd50a74a1c7f9c7752a86a675e9c212ccfe0"
+    },
+    {
+      "original_name": "Kth Smallest Element in a BST.md",
+      "path": "02_Order_Statistics_and_Traversal/Kth Smallest Element in a BST.md",
+      "sha256": "e0c4206e2acd31bbcc6f0d81c7ab9834293c562740dbd8c05b8932b78a37b3f5"
+    },
+    {
+      "original_name": "Kth largest & smallest element.md",
+      "path": "02_Order_Statistics_and_Traversal/Kth largest & smallest element.md",
+      "sha256": "8e672de2a1b30a2f583c16756e06385ee86c57e8e9952575379dd5e6ce07f19f"
+    },
+    {
+      "original_name": "In-order successor and predecessor.md",
+      "path": "02_Order_Statistics_and_Traversal/In-order successor and predecessor.md",
+      "sha256": "5cd369c0b72daf90ed8c53c68c606546721cd8847acf2a4558e054262622248c"
+    },
+    {
+      "original_name": "Predecessor & Successor of given node in BST.md",
+      "path": "02_Order_Statistics_and_Traversal/Predecessor & Successor of given node in BST.md",
+      "sha256": "a32b30830df4798b4e8550095edbcce25e77871daf0bedef614909b9267a3888"
+    },
+    {
+      "original_name": "Construct Binary Search Tree from Preorder Traversal.md",
+      "path": "03_Construction_and_Conversion/Construct Binary Search Tree from Preorder Traversal.md",
+      "sha256": "2d6b83f7225cc239e905bbc6e6a2280e0111a545c973fd05d47ca20d026b1a2a"
+    },
+    {
+      "original_name": "Construct Bst from Array.md",
+      "path": "03_Construction_and_Conversion/Construct Bst from Array.md",
+      "sha256": "5c9d0906be593ddc3cd798c12e479fdb1dbed655ed74bfff7ee61d6095b17ebc"
+    },
+    {
+      "original_name": "In-place conversion of Sorted DLL to Balanced BST.md",
+      "path": "03_Construction_and_Conversion/In-place conversion of Sorted DLL to Balanced BST.md",
+      "sha256": "1cca0afdcdcee49b6f7d8d03ed928f3c89528322f514e5910e6a26629a894793"
+    },
+    {
+      "original_name": "Merge 2 Bst.md",
+      "path": "03_Construction_and_Conversion/Merge 2 Bst.md",
+      "sha256": "a5dfe90d97c4f759236c666e3ebac74c13c1ee08d60891d857d7905827c07fb3"
+    },
+    {
+      "original_name": "Check if Bt is bst.md",
+      "path": "04_Validation_and_Recovery/Check if Bt is bst.md",
+      "sha256": "3cd946c95f6fe5b6f082e3a7463efbd072233b7225205f1afb84658a3b10e3da"
+    },
+    {
+      "original_name": "Validate Binary Search Tree.md",
+      "path": "04_Validation_and_Recovery/Validate Binary Search Tree.md",
+      "sha256": "6dbe94f080851d05a55a3ac05960aa3f0c40d85ebbca61cc413db763c58f248c"
+    },
+    {
+      "original_name": "Fix two nodes of Bst.md",
+      "path": "04_Validation_and_Recovery/Fix two nodes of Bst.md",
+      "sha256": "7cde76215ce7873cd5f27a21c99ccb5e101af0f3143bf5b2477dff07b00f33f0"
+    },
+    {
+      "original_name": "Recover Binary Search Tree.md",
+      "path": "04_Validation_and_Recovery/Recover Binary Search Tree.md",
+      "sha256": "3f8fa910e388e6785f76e59be3ff62a6d8f5ee4bae0d9f5c407664e074a0ef47"
+    },
+    {
+      "original_name": "Lowest Common Ancestor of a Binary Search Tree.md",
+      "path": "05_Search_Pairs_and_Relationships/Lowest Common Ancestor of a Binary Search Tree.md",
+      "sha256": "14f5d24bc5fb82ece4f3c85aa885c071265292ec7515ecb28208baddc2bb3725"
+    },
+    {
+      "original_name": "Pair with given target.md",
+      "path": "05_Search_Pairs_and_Relationships/Pair with given target.md",
+      "sha256": "baceb42cb4d2dbd62d3870a61e1a578b1097cd2ff5e1226c00f6c662fd2db9cb"
+    },
+    {
+      "original_name": "Two Sum IV.md",
+      "path": "05_Search_Pairs_and_Relationships/Two Sum IV.md",
+      "sha256": "7257b07618005a96d27cccffea516fda05a424f37a7a0de9a9bb02e8c538822a"
+    },
+    {
+      "original_name": "Find Largest Bst.md",
+      "path": "06_Advanced_BST_and_Binary_Tree/Find Largest Bst.md",
+      "sha256": "b8dec9355d5d3e3349f3dae6d6aca24556e07fa8dcfe72251004398f92bad7af"
+    },
+    {
+      "original_name": "Populate next right pointers.md",
+      "path": "06_Advanced_BST_and_Binary_Tree/Populate next right pointers.md",
+      "sha256": "f910c80296c4e6861a98f9af6fd4d6b34ae3b9554019d7481a090b6657a8e8ba"
+    }
+  ]
+}
