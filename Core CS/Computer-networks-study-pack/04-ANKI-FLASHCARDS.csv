@@ -1,0 +1,98 @@
+﻿Front,Back,Tags
+What is a computer network?,Connected devices exchanging data/resources over links using agreed protocols.,cn::foundations
+What is the Internet?,A network of interconnected networks.,cn::foundations
+Bandwidth vs latency vs throughput?,Bandwidth = capacity; latency = delay; throughput = actual successful transfer rate.,cn::foundations
+"What are PAN, LAN, MAN, WAN ordered by scope?","Personal, Local, Metropolitan, Wide Area Network.",cn::foundations
+What is network topology?,The physical or logical arrangement of network devices and connections.,cn::foundations
+Client-server vs P2P?,Client-server: client requests service from server. P2P: peers can both request and provide resources.,cn::foundations
+Name the seven OSI layers top to bottom.,"Application, Presentation, Session, Transport, Network, Data Link, Physical.",cn::models
+Name the common four TCP/IP layers top to bottom.,"Application, Transport, Internet, Link/Network Access.",cn::models
+OSI vs TCP/IP?,OSI is a seven-layer conceptual reference model; TCP/IP is commonly represented as a four-layer model of the Internet protocol suite.,cn::models
+What is encapsulation?,Adding layer-specific protocol control information as data moves down the sender's network stack.,cn::models
+What is de-encapsulation?,Removing the protocol layers in reverse order as data moves up the receiver's stack.,cn::models
+Name the common PDU sequence from application to physical.,Data → TCP segment/UDP datagram → IP packet → frame → bits.,cn::models
+Hub vs switch vs router?,Hub repeats signals (L1); switch forwards frames by MAC (L2); router forwards packets by IP/routing table (L3).,cn::ethernet
+How does a switch learn MAC addresses?,"It records the source MAC, incoming port, and VLAN from incoming frames.",cn::ethernet
+How does a switch choose where to forward a frame?,It looks up the destination MAC in its MAC address table.,cn::ethernet
+What happens to unknown unicast on a switch?,"It is flooded within the relevant VLAN, except the incoming port.",cn::ethernet
+What does Ethernet FCS do?,Uses a CRC-based value to detect frame corruption; it does not imply universal link-layer retransmission.,cn::ethernet
+Why are both IP and MAC addresses needed?,IP provides logical addressing/routing across networks; MAC provides local-link frame delivery to the next receiver.,cn::ethernet
+"For a remote IP destination, what MAC does the first frame target?",The default gateway's local-link MAC; the IP packet still targets the remote destination IP.,cn::ethernet
+What does ARP resolve?,An IPv4 next-hop address to a local link-layer/MAC address.,cn::ethernet
+Does a host ARP for a remote server's MAC?,No. It resolves the local next-hop router/default gateway's MAC.,cn::ethernet
+What does IPv6 use instead of ARP?,Neighbor Discovery based on ICMPv6.,cn::ethernet
+What is a VLAN?,A logical division of a switched network into separate Layer 2 broadcast domains.,cn::ethernet
+Access port vs trunk port?,"Access port belongs to one VLAN; trunk carries multiple VLANs, typically using 802.1Q tags.",cn::ethernet
+What problem does STP solve?,It prevents Layer 2 loops in bridged Ethernet networks by creating a loop-free logical topology.,cn::ethernet
+What is an IP address?,A logical address identifying an interface on an IP network so packets can be addressed and routed.,cn::ip
+IPv4 vs IPv6 address lengths?,IPv4 = 32 bits; IPv6 = 128 bits.,cn::ip
+What are the private IPv4 ranges?,10.0.0.0/8; 172.16.0.0/12; 192.168.0.0/16.,cn::ip
+What is CIDR?,"Classless Inter-Domain Routing; represents an IP network with a prefix length, such as /24.",cn::ip
+How many conventional usable hosts in a /24?,256 total addresses; 254 conventionally usable hosts (excluding network and broadcast).,cn::subnetting
+How many conventional usable hosts in a /26?,64 total addresses; 62 conventionally usable hosts.,cn::subnetting
+What is the subnet mask for /26?,255.255.255.192.,cn::subnetting
+What is the block size for /26 in the last octet?,64 addresses (256 − 192).,cn::subnetting
+What is the network address for 192.168.10.70/26?,192.168.10.64.,cn::subnetting
+What is the broadcast address for 192.168.10.70/26?,192.168.10.127.,cn::subnetting
+What is the usable host range for 192.168.10.70/26?,192.168.10.65 through 192.168.10.126.,cn::subnetting
+What is the default gateway?,The router used as the next hop for destinations outside the local subnet.,cn::routing
+What is longest-prefix match?,Choosing the most specific routing-table entry that matches the destination IP.,cn::routing
+On-link vs routed destination: what differs at the link layer?,On-link: frame targets destination host's MAC. Routed: frame targets next-hop router's MAC. IP packet retains final destination.,cn::routing
+Static vs dynamic routing?,Static routes are manually configured; dynamic routes are learned/updated using routing protocols.,cn::routing
+Distance vector vs link state?,Distance vector shares route information with neighbours; link state shares topology information and calculates paths.,cn::routing
+What does RIP use as its metric?,Hop count; 15 is maximum usable and 16 represents unreachable.,cn::routing
+What type of protocol is OSPF?,A link-state routing protocol that calculates shortest paths using Dijkstra's algorithm.,cn::routing
+What is BGP used for?,Exchanging routing information between autonomous systems; policy and path attributes influence route selection.,cn::routing
+What is an Autonomous System?,"A collection of IP networks under common administrative control and routing policy, identified by an ASN.",cn::routing
+What does DHCP do?,"Automatically supplies network configuration such as IP address, mask, gateway, and DNS servers.",cn::services
+What does DORA stand for?,Discover → Offer → Request → Acknowledge.,cn::services
+DHCP server/client UDP ports?,Server UDP 67; client UDP 68.,cn::services
+What does DNS do?,"A distributed naming system that returns records for domain names, including IP address records.",cn::services
+What is the uncached DNS lookup chain?,Recursive resolver → root → TLD → authoritative server → answer returned and cached.,cn::services
+DNS A vs AAAA vs CNAME?,A = IPv4 address; AAAA = IPv6 address; CNAME = alias to another name.,cn::services
+What is DNS TTL?,The time cacheable DNS data may be retained.,cn::services
+What port does DNS commonly use?,Port 53 over UDP; TCP 53 is also used when needed.,cn::services
+NAT vs PAT?,NAT translates IP addresses; PAT also translates transport ports and commonly lets many private devices share one public IPv4 address.,cn::services
+Is NAT/PAT a firewall?,No. NAT/PAT translates address/port information; it is not a replacement for firewall policy.,cn::services
+TCP vs UDP in one sentence?,TCP provides a reliable ordered byte stream; UDP sends independent datagrams without built-in delivery or ordering guarantees.,cn::transport
+Does TCP preserve application message boundaries?,No. TCP is a byte stream; the application protocol must frame its own messages.,cn::transport
+What are the TCP three-way handshake messages?,SYN → SYN-ACK → ACK.,cn::transport
+What does the third TCP handshake ACK confirm?,That the client received the server's SYN and initial sequence information.,cn::transport
+Typical graceful TCP close sequence?,FIN → ACK → FIN → ACK.,cn::transport
+How does TCP support reliable ordered delivery?,"Sequence numbers, ACKs, checksums, retransmission, buffering, and reordering; SACK can report noncontiguous received ranges.",cn::transport
+Flow control vs congestion control?,Flow control protects receiver buffers; congestion control responds to network congestion.,cn::transport
+What is a port?,A transport-layer service endpoint identifier used by the OS to deliver data to an application endpoint.,cn::transport
+What is a socket?,An operating-system communication endpoint used by an application.,cn::transport
+What is the TCP five-tuple?,"Protocol, source IP, source port, destination IP, destination port.",cn::transport
+What is the port-number range?,0–65535; ports are 16-bit values. Well-known ports are 0–1023.,cn::transport
+What is HTTP?,An application-layer request-response protocol for transferring web pages and resources.,cn::web
+What is HTTPS?,HTTP carried over TLS.,cn::web
+What does TLS provide?,"Server authentication through certificate validation, shared session key establishment, confidentiality, and integrity protection.",cn::web-security
+What does a server certificate bind?,An entity's identity to a public key.,cn::web-security
+What does HTTPS not guarantee?,"It does not prove the site operator is honest, the site has no vulnerabilities, or data stays protected after the server receives it.",cn::web-security
+What is SSL's status?,SSL is the obsolete predecessor of TLS; use TLS terminology for modern secure communication.,cn::web-security
+HTTP GET vs POST?,"GET retrieves a resource; POST submits data, commonly to create a resource or trigger processing.",cn::web
+HTTP PUT vs PATCH?,PUT commonly replaces/updates a resource; PATCH partially updates it.,cn::web
+"HTTP status 200, 201, 301?",200 OK; 201 Created; 301 Moved Permanently.,cn::web
+"HTTP status 400, 401, 404, 500?",400 Bad Request; 401 authentication required/failed; 404 Not Found; 500 Internal Server Error.,cn::web
+What does a CDN do?,Caches/distributes content on geographically distributed servers to reduce user latency and origin load.,cn::web
+What is the URL request sequence?,Parse/cache → DNS → route/next hop → TCP or QUIC → TLS for HTTPS → HTTP → response/resources → render.,cn::web-flow
+What does ping test?,"ICMP Echo reachability, round-trip time, and packet loss; failed ping alone is not conclusive.",cn::troubleshooting
+How does traceroute reveal hops?,It increases TTL/Hop Limit; expired probes normally trigger ICMP Time Exceeded from responding routers.,cn::troubleshooting
+What does '*' in traceroute mean?,No expected reply arrived in time; it does not prove the router/path is down.,cn::troubleshooting
+What is MTU?,The largest IP packet a link can carry without fragmentation.,cn::troubleshooting
+Who fragments IPv6 transit packets?,Routers do not fragment IPv6 transit packets; the source host handles fragmentation when needed.,cn::troubleshooting
+What does nslookup help diagnose?,DNS/name-resolution problems.,cn::troubleshooting
+What does Wireshark do?,Captures and inspects packet details for debugging and protocol analysis.,cn::troubleshooting
+What can a 169.254.x.x IPv4 address suggest?,"DHCP commonly did not provide an IPv4 address.",cn::troubleshooting
+What is a firewall?,A control that monitors and allows/blocks traffic according to configured security rules.,cn::security
+Stateful firewall vs packet filter?,Packet filter uses packet/header fields; stateful inspection also tracks connection state.,cn::security
+VPN vs proxy?,Proxy forwards application/request traffic as an intermediary; VPN creates an encrypted tunnel for configured device/network traffic.,cn::security
+Authentication vs authorisation?,Authentication verifies identity; authorisation determines permissions.,cn::security
+What is least privilege?,Give each user/application/system only the permissions needed for essential tasks.,cn::security
+IDS vs IPS?,IDS detects and alerts; IPS detects and can take preventive action such as blocking traffic.,cn::security
+What is NAC?,"Network Access Control enforces which users/devices may connect, potentially checking identity and device compliance.",cn::security
+Vulnerability assessment vs penetration test?,Assessment identifies/prioritises weaknesses; authorised penetration testing tests whether weaknesses can be exploited and their impact.,cn::security
+Where should volumetric DDoS filtering happen?,"As far upstream as possible, before traffic saturates the organisation's Internet link.",cn::security
+What is a SPOF?,A component or dependency whose failure interrupts a service because no effective alternate exists.,cn::architecture
+What is the incident response sequence in the guide?,Validate/triage → contain → preserve/investigate → eradicate → recover/monitor → communicate/review.,cn::architecture-security
