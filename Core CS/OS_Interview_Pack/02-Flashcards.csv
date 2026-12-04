@@ -1,0 +1,100 @@
+﻿Front,Back,Tags,Priority
+What is an operating system?,"System software that manages hardware/resources and provides abstractions and common services to applications. Core aims: resource management, abstraction, protection, efficiency, and responsiveness.",OS::Fundamentals,P0
+What are the OS's main resource-management responsibilities?,"Manage CPU scheduling, memory, files/storage, I/O devices, security/protection, networking/IPC, and error/accounting functions.",OS::Fundamentals,P0
+Kernel vs operating system?,"The kernel is the privileged core. The OS is broader and includes the kernel plus supporting libraries, services, utilities, shells, and often a GUI.",OS::Fundamentals,P0
+Kernel vs shell?,The kernel manages protected resources and hardware; the shell is usually a user-space command interpreter/interface that launches programs and invokes OS services.,OS::Fundamentals,P0
+User mode vs kernel mode?,User mode restricts application privileges. Kernel mode has elevated privileges to manage protected resources. System calls provide a controlled transition.,OS::Fundamentals,P0
+What is a system call?,"A controlled interface through which a user-mode program requests a kernel service, such as file I/O, process creation, or socket operations.",OS::Fundamentals,P0
+System call vs library call?,"A system call requests a kernel service and enters the kernel. A library call invokes library code; it may remain in user space or invoke system calls. `printf()` is a library function, not itself a system call.",OS::Fundamentals,P0
+Interrupt vs trap vs exception?,An interrupt is typically an asynchronous hardware event. Traps and instruction-generated exceptions are synchronous. Exact naming varies by processor architecture.,OS::Fundamentals,P1
+Does a modular kernel mean a microkernel?,No. Modularity means loadable components. Modules may still run in kernel space; Linux is a modular monolithic kernel.,OS::Fundamentals,P1
+What is the key trade-off of a microkernel?,"A small privileged core and user-space services improve modularity/isolation, but IPC and context transitions can add overhead.",OS::Fundamentals,P1
+Define a process.,A program in execution together with its execution state and OS-managed resources. A process normally has its own virtual address space and one or more threads.,OS::Processes,P0
+Define a thread.,"An execution path within a process. Threads commonly share the process address space/resources but have their own program counter, registers, stack, and thread-local state where supported.",OS::Processes,P0
+Process vs thread: what is the key memory distinction?,A process normally has its own virtual address space; threads in the same process share that address space. Each thread still has private execution state and a stack.,OS::Processes,P0
+What is stored in a PCB?,"Commonly process identity/PID, state, saved CPU context, scheduling information, memory-management information, and resource references. Exact layouts vary by OS.",OS::Processes,P1
+What is stored in a TCB?,"Per-thread execution/scheduling state, commonly including thread identity, registers/program counter, stack, and scheduling information. The exact PCB/TCB split is OS-specific.",OS::Processes,P1
+Name the five common process states.,"New, ready, running, waiting/blocked, and terminated.",OS::Processes,P0
+Ready vs blocked process?,Ready means able to run but waiting for CPU time. Blocked/waiting means waiting for an event such as I/O completion or a lock.,OS::Processes,P0
+What is a context switch?,"The CPU stops one thread, saves its execution state, and restores another thread's state so it can run. It enables multitasking but adds overhead.",OS::Processes,P0
+Why can context switches hurt performance?,They consume CPU time and can reduce cache/TLB effectiveness. Process switches may also change address-space context. Cost depends on hardware and OS design.,OS::Processes,P1
+Zombie vs orphan process?,Zombie: terminated but exit status not yet collected. Orphan: still running after its parent exits; on Unix-like systems it is typically re-parented to a system process or subreaper.,OS::Processes,P0
+Does a zombie process consume CPU?,"No. It has terminated and does not execute; a small process-table record, including exit status/PID information, remains until reaped.",OS::Processes,P1
+What does `fork()` do?,"On Unix-like systems, creates a child process. Parent receives the child PID; child receives 0; failure returns -1 in the parent and creates no child.",OS::Processes,P0
+What is copy-on-write in `fork()`?,Parent and child initially share physical pages. A write to a valid COW mapping triggers the OS to create a private copy for the writer and update its mapping.,OS::Processes,P0
+What does an `exec()`-family call do?,Replaces the calling process's program image with a new program. It does not create a process by itself; the PID normally remains the same. Success does not return.,OS::Processes,P0
+How does a shell commonly launch a program?,The shell calls `fork()`. The child calls `exec()` to replace its image; the parent may `wait()` for the child before accepting another command.,OS::Processes,P1
+What does a typical process address space contain?,"Text/code, initialized data, BSS, heap, and stack(s), plus possible shared libraries, memory-mapped files, runtime areas, and other mappings.",OS::Processes,P1
+Concurrency vs parallelism?,Concurrency means tasks make progress over overlapping periods. Parallelism means tasks execute simultaneously on separate execution units.,OS::Sync,P0
+Can concurrency happen on a single core?,Yes. A single core can interleave tasks so their progress overlaps over time. True parallel execution requires multiple execution units.,OS::Sync,P0
+What is a race condition?,"A result depends on the timing/interleaving of concurrent operations, often because shared mutable state is accessed without suitable synchronization.",OS::Sync,P0
+What is a critical section?,A region of code that accesses shared mutable state and must be protected against unsafe concurrent access.,OS::Sync,P0
+Why is `counter++` not necessarily atomic?,"It may compile into multiple steps such as read, add, and write. Concurrent increments can interleave and lose an update unless atomicity/synchronization is guaranteed.",OS::Sync,P1
+What is a mutex?,Primarily an ownership-based lock used for mutual exclusion around shared mutable state. The acquiring thread is expected to release it.,OS::Sync,P0
+What is a semaphore?,A counter-based synchronization primitive used for permits/resource counts or event signaling. Common operations are wait (decrement/block) and signal (increment/wake).,OS::Sync,P0
+Mutex vs semaphore?,A mutex is primarily an ownership lock for a critical section. A semaphore tracks permits or signals events and typically has no ownership requirement; another task may signal it.,OS::Sync,P0
+What is a monitor?,"A high-level construct that encapsulates shared state and operations, commonly providing mutual exclusion and condition variables for waiting/notifying.",OS::Sync,P1
+Why should a thread re-check a condition after waking from a condition variable?,Notification only means the condition may have changed; it does not guarantee the condition is still true when the thread resumes.,OS::Sync,P1
+How is the bounded producer-consumer problem commonly synchronized?,Use a mutex to protect the buffer plus counting semaphores for available slots and available items. Producers wait when full; consumers wait when empty.,OS::Sync,P1
+What is priority inversion?,"A high-priority thread waits on a resource held by a lower-priority thread, while medium-priority work prevents the lock holder from running and releasing it.",OS::Sync,P1
+Name two priority-inversion mitigations.,Priority inheritance temporarily boosts the lock holder; priority ceiling uses a resource ceiling priority to control task access.,OS::Sync,P1
+"When is shared memory useful for IPC, and what does it require?","It can be efficient for high-throughput local data exchange, especially large transfers, but processes need explicit synchronization such as mutexes, semaphores, or atomics.",OS::IPC,P0
+Pipe vs named pipe (FIFO)?,A pipe is a byte stream commonly used between related processes. A named pipe has a filesystem name and can connect unrelated local processes with suitable permissions.,OS::IPC,P1
+Message queue vs shared memory?,"A message queue exchanges discrete OS-managed messages and preserves message boundaries. Shared memory maps a common region and can be efficient, but requires synchronization.",OS::IPC,P1
+What is a socket?,A communication endpoint used for local or network IPC. Stream sockets are commonly TCP; datagram sockets are commonly UDP.,OS::IPC,P0
+What does CPU scheduling choose?,It chooses a runnable thread/process to execute on a CPU. The short-term scheduler makes these decisions frequently.,OS::Scheduling,P0
+Turnaround time vs waiting time vs response time?,Turnaround = completion − arrival. Waiting = total time in the ready queue. Response = first service/response − arrival.,OS::Scheduling,P0
+Preemptive vs non-preemptive scheduling?,"Preemptive scheduling can interrupt a running task and choose another. Non-preemptive scheduling lets it continue until exit, block, or voluntary yield.",OS::Scheduling,P0
+"How does FCFS work, and what is its common drawback?",Runs tasks in arrival order. It is simple but can cause the convoy effect: short tasks wait behind a long CPU-bound task.,OS::Scheduling,P0
+How does SJF work?,Selects the ready task with the shortest predicted next CPU burst. Under ideal assumptions with known burst lengths it minimizes average waiting time; long jobs can starve.,OS::Scheduling,P1
+How does SRTF differ from SJF?,SRTF is the preemptive form: it runs the task with the shortest remaining predicted CPU time.,OS::Scheduling,P1
+"How does priority scheduling risk starvation, and what is aging?",Low-priority tasks may wait indefinitely. Aging gradually increases the priority of tasks that have waited a long time.,OS::Scheduling,P0
+What is Round Robin scheduling?,A preemptive time-sharing algorithm that gives each ready task a fixed time quantum; a still-runnable task moves to the back of the ready queue when its quantum expires.,OS::Scheduling,P0
+What happens if Round Robin's quantum is too small or too large?,Too small: excessive context-switch overhead. Too large: it approaches FCFS and may worsen interactive response.,OS::Scheduling,P1
+What is MLFQ?,"Multi-Level Feedback Queue uses multiple ready queues and moves tasks based on observed behavior/CPU use, often favoring short interactive work. Promotion/aging rules help prevent starvation.",OS::Scheduling,P1
+What does virtual memory provide?,"A per-process virtual address space translated to physical memory, providing isolation, protection, and a convenient address-space abstraction.",OS::Memory,P0
+Paging vs segmentation?,"Paging divides virtual memory into fixed-size pages mapped to equal-size physical frames. Segmentation divides memory into variable-size logical regions such as code, data, and stack.",OS::Memory,P0
+What is a page table?,A structure that maps virtual page numbers to physical frame numbers and stores protection/status information.,OS::Memory,P1
+What is demand paging?,"Loading or resolving a page only when it is first needed, rather than loading every page in advance.",OS::Memory,P1
+What is a page fault?,"An exception raised when a memory access cannot be completed using the current mapping. The OS validates it, resolves a valid case or reports an invalid/protection access.",OS::Memory,P0
+What are the basic steps for a valid non-resident page fault?,Validate address/permissions; obtain a free frame or select a victim; load the page from its backing source if needed; update page-table/TLB state; retry the instruction.,OS::Memory,P0
+Is every page fault an error?,No. A valid non-resident page or copy-on-write write can cause a page fault that the OS resolves normally. Invalid/protected access is reported as an error.,OS::Memory,P0
+What does the TLB cache?,"Recent virtual-to-physical address translations. It is a translation cache, not a cache of file data or ordinary application data.",OS::Memory,P0
+TLB miss vs page fault?,A TLB miss means the translation is not cached; the page may already be in RAM. A page fault means the access requires OS fault handling.,OS::Memory,P0
+What does FIFO page replacement evict?,The page that has been resident the longest. FIFO is simple but can exhibit Belady's anomaly.,OS::Memory,P1
+What does LRU page replacement evict?,The page that has not been used for the longest time in the past. Exact tracking can be costly; practical systems use approximations.,OS::Memory,P1
+What does OPT/MIN page replacement evict?,The page whose next use is farthest in the future. It is optimal for a known reference string but not practical online because future references are unknown.,OS::Memory,P1
+What is Belady's anomaly?,The counterintuitive case where increasing the number of page frames increases page faults. FIFO is the classic example.,OS::Memory,P0
+Which named replacement algorithms in the guide are stack algorithms?,"OPT and LRU. Their resident-page sets have the inclusion property, so adding frames cannot increase faults. FIFO is not a stack algorithm.",OS::Memory,P1
+What is thrashing?,Excessive paging when active working sets do not fit in physical memory; the system spends too much time handling faults/moving pages instead of useful execution.,OS::Memory,P0
+What is a working set?,The set of pages a process has used within a recent time window; it helps estimate the frames needed for its active locality.,OS::Memory,P1
+What is copy-on-write?,Multiple processes/mappings share a physical page while unchanged. A write to a valid COW page triggers a private copy and a mapping update for the writer.,OS::Memory,P0
+Internal vs external fragmentation?,Internal fragmentation is wasted space inside an allocated unit. External fragmentation is free space split into non-contiguous holes.,OS::Memory,P0
+Does paging eliminate all fragmentation?,"No. Paging avoids external fragmentation in physical-frame allocation, but fixed-size allocation can still create internal fragmentation.",OS::Memory,P1
+How is memory protected between processes?,"The OS and hardware use separate virtual address spaces, page-table permissions, the MMU, privilege levels, and deliberate shared mappings to enforce access rules.",OS::Memory,P1
+Define deadlock.,A group of processes/threads is permanently blocked because each waits for a resource or event that can only be provided by another member of the group.,OS::Deadlocks,P0
+Name the four Coffman conditions.,Mutual exclusion; hold and wait; no preemption; circular wait.,OS::Deadlocks,P0
+Do the four Coffman conditions prove a deadlock has occurred?,"No. They are necessary conditions for this form of deadlock to be possible, not sufficient proof that deadlock is present.",OS::Deadlocks,P0
+When does a cycle in a resource-allocation graph prove deadlock?,"When every resource type in the cycle has a single instance. With multiple instances, a cycle alone does not prove deadlock.",OS::Deadlocks,P1
+Deadlock prevention vs avoidance?,Prevention breaks at least one necessary condition in advance. Avoidance grants a request only when the resulting state remains safe.,OS::Deadlocks,P0
+What is a safe state?,A state in which at least one sequence exists for all processes to finish given available resources and their remaining possible demands. Unsafe does not mean already deadlocked.,OS::Deadlocks,P1
+What is Banker's algorithm for?,"Deadlock avoidance: it checks whether granting a resource request leaves the system in a safe state, using declared maximum demand, allocation, need, and available resources.",OS::Deadlocks,P1
+Deadlock vs starvation vs livelock?,Deadlock: participants are blocked in a dependency cycle. Starvation: a task is continually denied service. Livelock: tasks remain active but make no useful progress.,OS::Deadlocks,P0
+What is an inode?,"In Unix-like filesystems, an inode stores file metadata and references to data blocks/extents. A directory entry generally maps a filename to an inode number.",OS::Storage,P1
+Hard link vs symbolic link?,A hard link is another directory entry to the same inode. A symbolic link is a separate filesystem object containing a path to a target and can become dangling.,OS::Storage,P1
+What does a file descriptor represent?,A per-process integer handle indexing the process descriptor table; it refers to a kernel open-file description.,OS::Storage,P0
+Where is the current file offset usually stored?,"In the open-file description, not in the integer file descriptor itself. Duplicated descriptors may refer to the same open-file description and share the offset.",OS::Storage,P1
+Summarise `open()`.,"Resolve the pathname through VFS/filesystem, check permissions/access mode, create or reference an open-file description, and return a file descriptor.",OS::Storage,P0
+Summarise `read()`.,"Use the descriptor/open-file description, check the page cache, issue storage I/O on a miss, copy available bytes to the user buffer, update the offset, and return a byte count or error.",OS::Storage,P0
+What are RAID 0 and RAID 1?,"RAID 0 stripes data with no redundancy. RAID 1 mirrors data, providing redundancy at the cost of usable capacity.",OS::Storage,P1
+What are RAID 5 and RAID 6?,RAID 5 uses distributed single parity and can tolerate one drive failure. RAID 6 uses distributed double parity and can tolerate two drive failures.,OS::Storage,P1
+Why is RAID not a backup?,"RAID does not by itself protect against accidental deletion, corruption, ransomware, or site-level failures.",OS::Storage,P0
+SMP vs NUMA?,SMP describes multiple comparable processors sharing memory and an OS. NUMA means memory access latency varies by locality; local memory is faster than remote memory.,OS::Architecture,P1
+Hard vs firm vs soft real-time?,"Hard: a missed deadline is failure. Firm: a late result has no value, though occasional misses may be tolerated. Soft: missing a deadline degrades quality but the result may remain useful.",OS::Architecture,P1
+CPU cache vs TLB vs OS page cache?,CPU cache stores instructions/data; TLB stores address translations; OS page cache stores file contents/filesystem data in RAM.,OS::Caching,P0
+What data structures provide average O(1) LRU cache operations?,A hash map from key to list iterator plus a doubly linked list ordered MRU at the front and LRU at the back.,OS::Caching,P0
+What data structures provide average O(1) LFU cache operations?,A key map storing value/frequency/list iterator; a map from frequency to recency-ordered key lists; and a minFrequency tracker. LRU can break ties within a frequency.,OS::Caching,P0
+Name four LRU/LFU cache edge cases to test.,"Miss sentinel colliding with a valid value; zero/negative capacity; updating an existing key; map/list consistency. For LFU also test frequency changes, tie-breaking, and long-lived frequency growth.",OS::Caching,P1
+TCP vs UDP?,"TCP is a reliable, ordered byte stream with flow/congestion control. UDP is best-effort datagrams with message boundaries but no built-in delivery/order guarantee. UDP is not inherently faster in every application.",Adjacent::Networking,P1
+HashMap vs TreeMap in Java?,"HashMap uses a hash table and has average O(1) basic operations without guaranteed iteration order. TreeMap uses a red-black tree, keeps keys ordered, and offers O(log n) operations and range queries.",Adjacent::Java,P1
+What is the comparison-sorting lower bound?,General comparison-based sorting requires Ω(n log n) comparisons in the worst case. Counting/radix sorts can do better under assumptions such as bounded integer keys.,Adjacent::Algorithms,P1
