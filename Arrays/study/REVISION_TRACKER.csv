@@ -1,0 +1,146 @@
+﻿problem,topic,pattern,status,confidence_0_to_3,last_reviewed,next_review,attempts,last_error,note_path
+Check if an Array is Sorted,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Check if an Array is Sorted.md
+Contains Duplicate,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Contains Duplicate.md
+Cyclically rotate an array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Cyclically rotate an array.md
+Find duplicates in an array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Find duplicates in an array.md
+Find minimum and maximum element in an array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Find minimum and maximum element in an array.md
+Find the Number Appearing Once,01_fundamentals,,unassessed,0,,,0,,"../01_fundamentals/Find Num that appear once, remaining twice.md"
+First Missing Positive,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/First Missing Positive.md
+First non-repeating element,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/First non-repeating element.md
+First Repeating Element,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/First Repeating Element.md
+Largest & Smallest element,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Largest & Smallest element.md
+Linear Search,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Linerar seearch.md
+Max Consecutive Ones,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Max Consecutive Ones.md
+Missing Number in array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Missing Number in array.md
+Reverse an Array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Reverse an Array.md
+Rotate array left,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Rotate array left.md
+Rotate Array(right),01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Rotate Array(right).md
+Running Sum of 1d Array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Running Sum of 1d Array.md
+Second Largest Element in an Array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Second Largest Element in an Array.md
+Second Smallest,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Second smallest.md
+Smallest Positive missing number,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Smallest Positive missing number.md
+Wave Array,01_fundamentals,,unassessed,0,,,0,,../01_fundamentals/Wave Array.md
+3Sum,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/3Sum.md
+4Sum,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/4Sum.md
+Alternate Positive and Negative Numbers,02_two_pointers_and_partitioning,,unassessed,0,,,0,,"../02_two_pointers_and_partitioning/Alternate +ve,-ve nums.md"
+Common in all three arrays,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Common in all three arrays.md
+Container With Most Water,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Container With Most Water.md
+Find the Duplicate Number,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Find the Duplicate Number.md
+Intersection of two arrays,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Intersection of two arrays.md
+Is Subsequence,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Is Subsequence.md
+Max sum path in two arrays,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Max sum path in two arrays.md
+Maximum area between two vertical lines,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Maximum area between two vertical lines.md
+Merge Sorted Array,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Merge Sorted Array.md
+Move all negative elements to end,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Move all negative elements to end.md
+Move All Negative Numbers To Beginning And Positive To End,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Move All Negative Numbers To Beginning And Positive To End.md
+Move Zeroes,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Move Zeroes.md
+Pair Sum,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Pair Sum.md
+Rearrange array in alternating positive and negative items,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Rearrange array in alternating positive and negative items.md
+Remove Duplicates from Sorted Array,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Remove Duplicates from Sorted Array.md
+Sort 0 1 2 (Dutch National Flag Algorithm),02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Sort 0 1 2 (Dutch National Flag Algorithm).md
+Squares of a Sorted Array,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Squares of a Sorted Array.md
+Trapping Rain Water,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Trapping Rain Water.md
+Triplet Sum in Array,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Triplet Sum in Array.md
+Two Sum,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Two Sum.md
+Two Sum - Pair with Given Sum,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Two Sum - Pair with Given Sum.md
+Union of two sorted arrays,02_two_pointers_and_partitioning,,unassessed,0,,,0,,../02_two_pointers_and_partitioning/Union of two sorted arrays.md
+Best Time to Buy and Sell Stock,03_sliding_window,,unassessed,0,,,0,,../03_sliding_window/Best Time to Buy and Sell Stock.md
+Indexes of a subarray with given sum,03_sliding_window,,unassessed,0,,,0,,../03_sliding_window/Indexes of a subarray with given sum.md
+Longest Substring Without Repeating Characters,03_sliding_window,,unassessed,0,,,0,,../03_sliding_window/Longest Substring Without Repeating Characters.md
+Subarray with given sum,03_sliding_window,,unassessed,0,,,0,,../03_sliding_window/Subarray with given sum.md
+Number of Subarrays with Bounded Maximum,03_sliding_window,,unassessed,0,,,0,,../03_sliding_window/umber of Subarrays with Bounded Maximum.md
+Brick Wall,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Brick Wall.md
+Count subarrays with given xor K,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Count subarrays with given xor K.md
+"Equal 0, 1 and 2",04_prefix_sums_and_hashing,,unassessed,0,,,0,,"../04_prefix_sums_and_hashing/Equal 0, 1 and 2.md"
+Equilibrium Index,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Equilibrium Index.md
+Find Pair with Given Difference,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Find Pair with Given Difference.md
+Find Pivot Index,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Find Pivot Index.md
+Find the repeating and missing number,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Find the repeating and missing number.md
+Longest Consecutive Sequence,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Longest Consecutive Sequence.md
+Longest subarray with sum K,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Longest subarray with sum K.md
+Longest Subarray Zero Sum,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Longest Subarray Zero Sum.md
+Majority Element [n%2],04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Majority Element [n%2].md
+Majority Element II [n%3],04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Majority Element II [n%3].md
+Product of Array Except Self,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Product of Array Except Self.md
+Subarray Sum Equals K,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Subarray Sum Equals K.md
+Subarray Sums Divisible by K,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Subarray Sums Divisible by K.md
+Subarray with 0 sum,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Subarray with 0 sum.md
+Subarrays with equal 1s and 0s,04_prefix_sums_and_hashing,,unassessed,0,,,0,,../04_prefix_sums_and_hashing/Subarrays with equal 1s and 0s.md
+Aggressive Cows,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Aggressive Cows.md
+Allocate Books or Allocate Minimum Pages,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Allocate Books or Allocate Minimum Pages.md
+Binary Search,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Binary Search.md
+Capacity To Ship Packages Within D Days,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Capacity To Ship Packages Within D Days.md
+Count occurrences of a number in a sorted array with duplicates,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Count occurrences of a number in a sorted array with duplicates.md
+Find First and Last Position of Element in Sorted Array,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Find First and Last Position of Element in Sorted Array.md
+Find minimum in Rotated Sorted Array,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Find minimum in Rotated Sorted Array.md
+Find Nth root of number M,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Find Nth root of number M.md
+Find Peak Element,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Find Peak Element.md
+Find rotation,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Find rotation.md
+Find the Smallest Divisor Given a Threshold,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Find the Smallest Divisor Given a Threshold.md
+Finding square root,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Finding square root.md
+First Bad Version,05_binary_search,,unassessed,0,,,0,,../05_binary_search/First Bad Version.md
+Floor & Ceil in Sorted Array,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Floor & Ceil in Sorted Array.md
+Koko Eating Bananas,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Koko Eating Bananas.md
+Kth element of 2 sorted arrays,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Kth element of 2 sorted arrays.md
+Kth Missing Positive Number,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Kth Missing Positive Number.md
+Matrix Median,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Matrix Median.md
+Median of Two Sorted Arrays,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Median of Two Sorted Arrays.md
+Minimize Max Distance to Gas Station,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Minimize Max Distance to Gas Station.md
+Minimum days to make M bouquets,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Minimum days to make M bouquets.md
+Painter's Partition Problem,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Painter's Partition Problem.md
+Search a 2D Matrix,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Search a 2D Matrix.md
+Search in Rotated Sorted Array,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Search in Rotated Sorted Array.md
+Search in Rotated Sorted Array II,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Search in Rotated Sorted Array II.md
+Search Insert Position,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Search Insert Position.md
+Single Element in a Sorted Array,05_binary_search,,unassessed,0,,,0,,../05_binary_search/Single Element in a Sorted Array.md
+Split Array Largest Sum,05_binary_search,,unassessed,0,,,0,,../05_binary_search/split array largest sum.md
+Bubble Sort,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Bubble Sort.md
+Check Arithmetic Progression,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Check Arithmetic Progression.md
+Chocolate Distribution,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Chocolate Distribution.md
+Count Inversions,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Count Inversions.md
+Insertion Sort,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Insertion Sort.md
+Make Unique Array,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Make Unique Array.md
+Max Chunks To Make Sorted,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Max Chunks To Make Sorted.md
+Max Chunks To Make Sorted II,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Max Chunks To Make Sorted II.md
+Minimize the Heights II,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Minimize the Heights II.md
+Next Greater Element III,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Next Greater Element III.md
+Next Permutation,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Next Permutation.md
+Reverse Pairs,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Reverse Pairs.md
+Selection Sort,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Selection Sort.md
+Smallest +ve Integer cannot represented as Sum,06_sorting_and_ordering,,unassessed,0,,,0,,../06_sorting_and_ordering/Smallest +ve Integer cannot represented as Sum.md
+Best Time to Buy and Sell Stock II,07_greedy_and_intervals,,unassessed,0,,,0,,../07_greedy_and_intervals/Best Time to Buy and Sell Stock II.md
+Insert Interval,07_greedy_and_intervals,,unassessed,0,,,0,,../07_greedy_and_intervals/Insert Interval.md
+Leaders in an array,07_greedy_and_intervals,,unassessed,0,,,0,,../07_greedy_and_intervals/Leaders in an array.md
+Maximum Index,07_greedy_and_intervals,,unassessed,0,,,0,,../07_greedy_and_intervals/Maximum Index.md
+Merge Intervals,07_greedy_and_intervals,,unassessed,0,,,0,,../07_greedy_and_intervals/Merge Intervals.md
+Minimum Platforms,07_greedy_and_intervals,,unassessed,0,,,0,,../07_greedy_and_intervals/Minimum Platforms.md
+Non-Decreasing Array,07_greedy_and_intervals,,unassessed,0,,,0,,../07_greedy_and_intervals/Non-Decreasing Array.md
+Coin Change,08_dynamic_programming_and_backtracking,,unassessed,0,,,0,,../08_dynamic_programming_and_backtracking/Coin Change.md
+Combination Sum,08_dynamic_programming_and_backtracking,,unassessed,0,,,0,,../08_dynamic_programming_and_backtracking/Combination Sum.md
+Longest alternating subsequence,08_dynamic_programming_and_backtracking,,unassessed,0,,,0,,../08_dynamic_programming_and_backtracking/Longest alternating subsequence.md
+Maximum Product Subarray,08_dynamic_programming_and_backtracking,,unassessed,0,,,0,,../08_dynamic_programming_and_backtracking/Maximum Product Subarray.md
+Maximum Subarray Sum,08_dynamic_programming_and_backtracking,,unassessed,0,,,0,,../08_dynamic_programming_and_backtracking/Maximum Subarray Sum.md
+Pascal's Triangle,08_dynamic_programming_and_backtracking,,unassessed,0,,,0,,../08_dynamic_programming_and_backtracking/Pascal's Triangle.md
+Unique Paths,08_dynamic_programming_and_backtracking,,unassessed,0,,,0,,../08_dynamic_programming_and_backtracking/Unique Paths.md
+Coverage of All Zeroes (alternate capture),09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/coverages of all zero.md
+Find a Peak Element II,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Find a Peak Element II.md
+Matrix Is Symmetric or not,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Matrix Is Symmetric or not.md
+Print Spiral,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Print Spiral.md
+Rotate Image,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Rotate Image.md
+Rotate matrix,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Rotate matrix.md
+Rotate matrix clockwise,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Rotate matrix clockwise.md
+Row with max 1's,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Row with max 1's.md
+Search in a 2D Matrix II,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Search in a 2D Matrix II.md
+Set Matrix Zeroes,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Set Matrix Zeroes.md
+Spiral Matrix,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Spiral Matrix.md
+Sum Of Zeroes,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Sum Of Zeroes.md
+Transpose of Matrix,09_matrices_and_2d_arrays,,unassessed,0,,,0,,../09_matrices_and_2d_arrays/Transpose of Matrix.md
+Implement two stacks in an array,10_stacks_and_monotonic_stack,,unassessed,0,,,0,,../10_stacks_and_monotonic_stack/Implement two stacks in an array.md
+Next Greater Element,10_stacks_and_monotonic_stack,,unassessed,0,,,0,,../10_stacks_and_monotonic_stack/Next Greater Element.md
+Stock span,10_stacks_and_monotonic_stack,,unassessed,0,,,0,,../10_stacks_and_monotonic_stack/Stock span.md
+Factorial of large numbers,11_advanced_structures_and_math,,unassessed,0,,,0,,../11_advanced_structures_and_math/Factorial of large numbers.md
+Find Modular exponentiation(x^n),11_advanced_structures_and_math,,unassessed,0,,,0,,../11_advanced_structures_and_math/Find Modular exponentiation(x^n).md
+Grid Illumination,11_advanced_structures_and_math,,unassessed,0,,,0,,../11_advanced_structures_and_math/Grid Illumination.md
+Insert Delete GetRandom O(1),11_advanced_structures_and_math,,unassessed,0,,,0,,../11_advanced_structures_and_math/Insert Delete GetRandom O(1).md
+Insert Delete GetRandom O(1) - Duplicates allowed,11_advanced_structures_and_math,,unassessed,0,,,0,,../11_advanced_structures_and_math/Insert Delete GetRandom O(1) - Duplicates allowed.md
+"Pow(x, n)",11_advanced_structures_and_math,,unassessed,0,,,0,,"../11_advanced_structures_and_math/Pow(x, n).md"

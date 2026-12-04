@@ -1,0 +1,18 @@
+{
+  "problem_notes": 145,
+  "topic_folders": 11,
+  "solution_only": 32,
+  "folder_counts": {
+    "01_fundamentals": 21,
+    "02_two_pointers_and_partitioning": 24,
+    "03_sliding_window": 5,
+    "04_prefix_sums_and_hashing": 17,
+    "05_binary_search": 28,
+    "06_sorting_and_ordering": 14,
+    "07_greedy_and_intervals": 7,
+    "08_dynamic_programming_and_backtracking": 7,
+    "09_matrices_and_2d_arrays": 13,
+    "10_stacks_and_monotonic_stack": 3,
+    "11_advanced_structures_and_math": 6
+  }
+}
