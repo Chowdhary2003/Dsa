@@ -1,0 +1,41 @@
+﻿Front,Back,Tags
+Tell me about yourself,Degree → e-commerce project → plant-classification project → backend/full-stack interest → entry-level role.,P1|Introduction
+Why did you choose CSE?,Interest in computing → core fundamentals → applied learning through projects.,P1|Motivation
+Why software development?,Solve a problem → build something useful → enjoy learning and improving.,P1|Motivation
+Why this role?,Name 2–3 responsibilities from the job description → connect relevant project skills → explain what you want to learn.,P1|Role fit
+Why this company?,Verified product/initiative → relevant job requirement → why the connection interests you.,P1|Company
+What do you know about the company?,What it does → who it serves → one verified fact → relevance to the role.,P1|Company
+Why should we hire you?,CS foundation → real project evidence → ownership and testing → learning mindset.,P1|Role fit
+What are your strengths?,Choose two genuine strengths; attach one real example to each.,P1|Self-awareness
+What is your weakness?,Real manageable behaviour → impact → improvement action → progress; avoid fake perfectionism.,P1|Self-awareness
+What motivates you?,Problem solved → working result → learning/feedback → value to users or team.,P2|Motivation
+Where do you see yourself in five years?,Strong fundamentals → reliable feature ownership → deeper backend/API/database/testing skills → broader responsibility.,P2|Goals
+Explain the e-commerce project.,Problem/features → React frontend → Node/Express APIs → MongoDB → JWT authentication → my contribution → challenge → testing/limits.,P1|Project|Ecommerce
+What can you say about the e-commerce project stack?,React; Node.js; Express.js; MongoDB; JWT-based authentication. Explain only what was actually implemented.,P1|Project|Ecommerce
+Explain the plant-disease project.,Image classification → CNN → Python/TensorFlow/Keras → dataset and preprocessing → my contribution → evaluation → limitations.,P1|Project|ML
+Which plant-project claims must be verified?,"PlantVillage version/count; 20,639 images; data split; evaluation method; 92% accuracy; your contribution.",P1|Project|ML|Verify
+How do you explain a technical challenge?,Reproduce → isolate cause → inspect evidence → test a fix → verify outcome → lesson.,P2|STAR
+How do you explain teamwork or disagreement?,Shared goal → my role → listen → compare options against requirements → resolve → outcome.,P2|STAR
+How do you explain a mistake?,Own it → assess impact → communicate → fix → verify → prevent recurrence.,P2|STAR
+How do you show initiative?,Real issue/improvement noticed → action without waiting for instruction → actual outcome.,P2|STAR
+How do you explain a deadline challenge?,Competing commitments → prioritise by impact/dependencies → break down → communicate risk → result.,P2|STAR
+How do you handle feedback?,Listen fully → clarify → choose improvement → apply it → check whether work improved.,P2|STAR
+How do you handle a problem you cannot solve immediately?,Understand/reproduce → break down → inspect docs/code/errors → test causes → ask focused question → record learning.,P2|Problem solving
+How do you prioritise work?,Clarify outcome/deadline/dependencies → break down → prioritise impact and urgency → track → communicate risks early.,P2|Work style
+How do you handle pressure?,Clarify must-deliver scope → identify risks/dependencies → split tasks → test critical paths → communicate early.,P2|Work style
+How do you ensure code quality?,Understand requirement → consider edge cases → validate inputs → test normal/failure cases → review changes.,P2|Engineering practice
+How do you learn a new technology?,Understand fundamentals → consult documentation → build a small example → apply to a task → test and review.,P2|Learning
+How do you adapt to changing requirements?,Understand what changed and why → assess scope/design/dependencies/deadline → agree trade-offs → update plan.,P2|Adaptability
+What methodology have you used?,"Describe actual iterative steps. Do not claim formal sprints, stand-ups, Scrum, or CI/CD unless used.",P3|Methodology
+What are your salary expectations?,Research role + city + level; understand CTC/fixed/variable/benefits; give a researched range if pressed.,P3|Practical
+When can you join?,"Give a truthful date/availability and disclose real academic, notice, or personal constraints.",P3|Practical
+Are you willing to relocate or work shifts?,"State actual flexibility and constraints; ask about location, frequency, and expected schedule.",P3|Practical
+What questions should you ask the interviewer?,First 3–6 month expectations; initial project/tasks; code review/testing; onboarding/training.,P3|Closing
+What is the general answer framework?,Answer → Evidence → Relevance.,Framework
+What is the behavioural answer framework?,STAR: Situation → Task → Action → Result; add a lesson. Spend most time on Action.,Framework
+What is the situational answer framework?,Clarify → Evaluate → Act → Communicate.,Framework
+How long should a self-introduction take?,About 45–60 seconds; keep it under 90 seconds.,Delivery
+How long should a behavioural answer take?,About 60–90 seconds; keep context short and focus on personal action.,Delivery
+What should you avoid claiming about the e-commerce app?,"Production traffic, scalability under load, payment security, cloud deployment, or business impact unless personally implemented and verified.",Project|Ecommerce|Caution
+What should you avoid claiming about the ML project?,"Do not imply 92% guarantees field performance; explain split, evaluation method, dataset, and limitations.",Project|ML|Caution
+How should you answer when you do not know something?,"Say what you do not know; explain how you would investigate, learn, or ask for help.",Delivery
