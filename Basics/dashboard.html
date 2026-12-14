@@ -1,0 +1,161 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem Library · At a glance</title>
+<style>
+:root { color-scheme: light; --ink:#17212b; --muted:#647180; --line:#e4e9ee; --panel:#fff; --canvas:#f5f7f9; --accent:#225c85; --soft:#eaf2f8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--canvas); color:var(--ink); font:14px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
+main { width:min(1440px, calc(100% - 40px)); margin:32px auto 60px; }
+header { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; margin-bottom:22px; }
+.eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.12em; font-size:11px; font-weight:750; }
+h1 { margin:4px 0 4px; font-size:clamp(25px,3vw,34px); letter-spacing:-.04em; }
+.sub { margin:0; color:var(--muted); }
+.header-note { color:var(--muted); font-size:12px; text-align:right; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:10px; margin:20px 0 18px; }
+.stat { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:13px 15px; }
+.stat strong { display:block; font-size:23px; line-height:1.1; letter-spacing:-.03em; }
+.stat span { color:var(--muted); font-size:12px; }
+.panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.toolbar { padding:15px; border-bottom:1px solid var(--line); }
+.controls { display:grid; grid-template-columns:minmax(220px,1fr) 190px auto; gap:10px; align-items:center; }
+input[type=search], select { width:100%; height:39px; border:1px solid #d8e0e7; border-radius:8px; background:white; padding:0 12px; font:inherit; color:var(--ink); outline:none; }
+input[type=search]:focus, select:focus { border-color:var(--accent); box-shadow:0 0 0 3px #225c8518; }
+.toggle { color:var(--muted); white-space:nowrap; font-size:12px; display:flex; gap:7px; align-items:center; }
+.topics { display:flex; flex-wrap:wrap; gap:7px; margin-top:12px; }
+.topic-btn { border:1px solid var(--line); border-radius:999px; background:#fff; color:#40505e; padding:6px 10px; font:inherit; font-size:12px; cursor:pointer; }
+.topic-btn:hover { border-color:#aabaca; }
+.topic-btn.active { background:var(--soft); color:var(--accent); border-color:#b9d0e0; font-weight:700; }
+.topic-btn span { opacity:.7; margin-left:4px; font-variant-numeric:tabular-nums; }
+.resultbar { display:flex; justify-content:space-between; gap:12px; padding:11px 15px; color:var(--muted); font-size:12px; border-bottom:1px solid var(--line); }
+.table-wrap { overflow:auto; }
+table { width:100%; border-collapse:collapse; min-width:700px; }
+thead th { position:sticky; top:0; z-index:1; background:#f8fafb; color:#5d6b78; text-align:left; text-transform:uppercase; letter-spacing:.07em; font-size:10px; font-weight:750; padding:10px 13px; border-bottom:1px solid var(--line); }
+tbody td { padding:10px 13px; border-bottom:1px solid #edf0f3; vertical-align:top; }
+tbody tr:last-child td { border-bottom:0; }
+tbody tr:hover { background:#f9fbfc; }
+.num { color:#9aa5af; width:42px; font-size:11px; font-variant-numeric:tabular-nums; }
+.problem a { color:var(--ink); text-decoration:none; font-weight:650; }
+.problem a:hover { color:var(--accent); text-decoration:underline; }
+.desc { display:none; color:var(--muted); font-size:11px; line-height:1.4; margin-top:3px; max-width:780px; }
+body.show-desc .desc { display:block; }
+.topic-tag { display:inline-block; border-radius:5px; background:#f0f3f6; color:#495866; padding:3px 7px; font-size:11px; white-space:nowrap; }
+.pattern { color:#536271; font-size:12px; }
+.level { color:#61704e; background:#f1f5eb; border-radius:5px; padding:3px 7px; font-size:10px; white-space:nowrap; }
+.empty { padding:42px 15px; text-align:center; color:var(--muted); }
+footer { color:var(--muted); font-size:11px; margin-top:12px; }
+@media (max-width:700px) {
+ main { width:calc(100% - 20px); margin:18px auto 40px; }
+ header { align-items:flex-start; flex-direction:column; }
+ .header-note { text-align:left; }
+ .controls { grid-template-columns:1fr 1fr; }
+ input[type=search] { grid-column:1/-1; }
+ .toggle { grid-column:1/-1; }
+ .stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <div class="eyebrow">Problem library</div>
+    <h1>All problems, at a glance</h1>
+    <p class="sub">One searchable view across every topic, pattern, and difficulty.</p>
+  </div>
+  <div class="header-note">Select any problem title to open its Markdown note.<br>New notes are picked up when you regenerate this dashboard.</div>
+</header>
+<section class="stats" id="stats" aria-label="Library summary"></section>
+<section class="panel">
+  <div class="toolbar">
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search problems, topics, or patterns…" aria-label="Search problems">
+      <select id="sort" aria-label="Sort problems">
+        <option value="topic">Sort: Topic</option>
+        <option value="title">Sort: Problem name</option>
+        <option value="pattern">Sort: Pattern</option>
+        <option value="difficulty">Sort: Difficulty</option>
+      </select>
+      <label class="toggle"><input id="showDesc" type="checkbox"> Show problem summaries</label>
+    </div>
+    <div class="topics" id="topics" aria-label="Filter by topic"></div>
+  </div>
+  <div class="resultbar"><span id="resultCount" aria-live="polite"></span><span id="sortHint">All topics · topic order</span></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>#</th><th>Problem</th><th>Topic</th><th>Pattern</th><th>Level</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No matching problems. Try a different search or topic.</div>
+  </div>
+</section>
+<footer>Overview generated from the metadata in each problem note. Run <code>python generate_dashboard.py</code> after adding or editing notes.</footer>
+</main>
+<script>
+const problems = [{"title": "Check if a given Year is Leap Year", "topic": "Fundamentals", "pattern": "Conditional logic", "difficulty": "Beginner", "language": "C++17", "description": "You are given an Integer n. Return true if It is a Leap Year otherwise return false. A leap year is a year that contains an additional day, February 29th, making it 366 days long i…", "path": "01-fundamentals/check-if-a-given-year-is-leap-year.md", "href": "01-fundamentals/check-if-a-given-year-is-leap-year.md", "topic_order": "01"}, {"title": "Check whether a given number is even or odd", "topic": "Fundamentals", "pattern": "Parity", "difficulty": "Beginner", "language": "C++17", "description": "Given a number n, check whether it is even or odd. Return true for even and false for odd.", "path": "01-fundamentals/check-whether-a-given-number-is-even-or-odd.md", "href": "01-fundamentals/check-whether-a-given-number-is-even-or-odd.md", "topic_order": "01"}, {"title": "Compute average of two numbers without overflow", "topic": "Fundamentals", "pattern": "Overflow-safe arithmetic", "difficulty": "Beginner", "language": "C++17", "description": "Given two numbers A and B such that 0 <= A <= B <= 2³¹ − 1, compute their arithmetic mean (A + B) / 2 without overflowing the integer sum. The result may contain a fractional part.", "path": "01-fundamentals/compute-average-of-two-numbers-without-overflow.md", "href": "01-fundamentals/compute-average-of-two-numbers-without-overflow.md", "topic_order": "01"}, {"title": "Find the Largest Number Among Three Numbers", "topic": "Fundamentals", "pattern": "Comparisons", "difficulty": "Beginner", "language": "C++17", "description": "Given three integers, the task is to find the largest number among them.", "path": "01-fundamentals/find-the-largest-number-among-three-numbers.md", "href": "01-fundamentals/find-the-largest-number-among-three-numbers.md", "topic_order": "01"}, {"title": "Print multiplication table of a number", "topic": "Fundamentals", "pattern": "Iteration", "difficulty": "Beginner", "language": "C++17", "description": "Given an integer n and a limit (default 10), print n multiplied by each integer from 1 through the limit.", "path": "01-fundamentals/print-multiplication-table-of-a-number.md", "href": "01-fundamentals/print-multiplication-table-of-a-number.md", "topic_order": "01"}, {"title": "Swap Two Numbers Without Using Third Variable", "topic": "Fundamentals", "pattern": "Bitwise operations", "difficulty": "Beginner", "language": "C++17", "description": "Given two variables a and y, swap two variables without using a third variable.", "path": "01-fundamentals/swap-two-numbers-without-using-third-variable.md", "href": "01-fundamentals/swap-two-numbers-without-using-third-variable.md", "topic_order": "01"}, {"title": "Armstrong's number or not", "topic": "Mathematics & number theory", "pattern": "Digit extraction · integer powers", "difficulty": "Beginner", "language": "C++17", "description": "Given a number x, determine whether the given number is Armstrong's number or not. A positive integer of n digits is called an Armstrong number of order n (order is the number of d…", "path": "02-mathematics/armstrongs-number-or-not.md", "href": "02-mathematics/armstrongs-number-or-not.md", "topic_order": "02"}, {"title": "Check for Prime Number", "topic": "Mathematics & number theory", "pattern": "Trial division · 6k ± 1", "difficulty": "Beginner", "language": "C++17", "description": "Given a number n, check whether it is a prime number or not. Note: A prime number is a number greater than 1 that has no positive divisors other than 1 and itself.", "path": "02-mathematics/check-for-prime-number.md", "href": "02-mathematics/check-for-prime-number.md", "topic_order": "02"}, {"title": "Check if a large number is divisible by 6 or not", "topic": "Mathematics & number theory", "pattern": "Divisibility rules · string scan", "difficulty": "Beginner", "language": "C++17", "description": "Given a number, the task is to check if a number is divisible by 6 or not. The input number may be large and it may not be possible to store even if we use long long int.", "path": "02-mathematics/check-if-a-large-number-is-divisible-by-6-or-not.md", "href": "02-mathematics/check-if-a-large-number-is-divisible-by-6-or-not.md", "topic_order": "02"}, {"title": "Check if a number is Palindrome", "topic": "Mathematics & number theory", "pattern": "Half reversal", "difficulty": "Beginner", "language": "C++17", "description": "Given an integer n, determine whether its decimal representation reads the same forwards and backwards. Negative values are not palindromes.", "path": "02-mathematics/check-if-a-number-is-palindrome.md", "href": "02-mathematics/check-if-a-number-is-palindrome.md", "topic_order": "02"}, {"title": "Check if given number is perfect square", "topic": "Mathematics & number theory", "pattern": "Binary search · integer bounds", "difficulty": "Beginner", "language": "C++17", "description": "Given an integer n, determine whether there is an integer r such that r × r = n. Negative numbers are not perfect squares.", "path": "02-mathematics/check-if-given-number-is-perfect-square.md", "href": "02-mathematics/check-if-given-number-is-perfect-square.md", "topic_order": "02"}, {"title": "Count digits in num", "topic": "Mathematics & number theory", "pattern": "Digit extraction", "difficulty": "Beginner", "language": "C++17", "description": "Given a signed integer N, return the number of decimal digits in its magnitude. Zero has one digit.", "path": "02-mathematics/count-digits-in-num.md", "href": "02-mathematics/count-digits-in-num.md", "topic_order": "02"}, {"title": "Count digits that divide n evenly", "topic": "Mathematics & number theory", "pattern": "Digit extraction · modulo", "difficulty": "Beginner", "language": "C++17", "description": "Given a positive integer n, count the number of digits in n that divide n evenly (i.e., without leaving a remainder). Return the total number of such digits.", "path": "02-mathematics/count-digits-that-divide-n-evenly.md", "href": "02-mathematics/count-digits-that-divide-n-evenly.md", "topic_order": "02"}, {"title": "Difference between sum of the squares of first n natural numbers and square of sum", "topic": "Mathematics & number theory", "pattern": "Closed-form formulas", "difficulty": "Beginner", "language": "C++17", "description": "Given n = 0, calculate the absolute difference between (1 + 2 + … + n)² and (1² + 2² + … + n²). This int64t implementation supports n up to 77,935.", "path": "02-mathematics/difference-between-sum-of-the-squares-of-first-n-natural-numbers-and-square-of-sum.md", "href": "02-mathematics/difference-between-sum-of-the-squares-of-first-n-natural-numbers-and-square-of-sum.md", "topic_order": "02"}, {"title": "Factorial of a Number", "topic": "Mathematics & number theory", "pattern": "Accumulation · recursion", "difficulty": "Beginner", "language": "C++17", "description": "Given the number n (n =0), find its factorial. Factorial of n is defined as 1 x 2 x ... x n. For n = 0, factorial is 1.", "path": "02-mathematics/factorial-of-a-number.md", "href": "02-mathematics/factorial-of-a-number.md", "topic_order": "02"}, {"title": "Fibonacci Number", "topic": "Mathematics & number theory", "pattern": "Dynamic programming · rolling state", "difficulty": "Beginner", "language": "C++17", "description": "The Fibonacci numbers, commonly denoted F(n) form a sequence, called the Fibonacci sequence, such that each number is the sum of the two preceding ones, starting from 0 and 1. That…", "path": "02-mathematics/fibonacci-number.md", "href": "02-mathematics/fibonacci-number.md", "topic_order": "02"}, {"title": "Find all factorial numbers less than or equal to n", "topic": "Mathematics & number theory", "pattern": "Generated sequence · overflow guard", "difficulty": "Beginner", "language": "C++17", "description": "Given an integer n, return every factorial of a positive integer that is less than or equal to n, in increasing order.", "path": "02-mathematics/find-all-factorial-numbers-less-than-or-equal-to-n.md", "href": "02-mathematics/find-all-factorial-numbers-less-than-or-equal-to-n.md", "topic_order": "02"}, {"title": "GCD of two numbers", "topic": "Mathematics & number theory", "pattern": "Euclidean algorithm", "difficulty": "Beginner", "language": "C++17", "description": "Given two positive integers a and b, the task is to find the GCD of the two numbers.", "path": "02-mathematics/gcd-of-two-numbers.md", "href": "02-mathematics/gcd-of-two-numbers.md", "topic_order": "02"}, {"title": "LCM And GCD", "topic": "Mathematics & number theory", "pattern": "Euclidean algorithm · derived formula", "difficulty": "Beginner", "language": "C++17", "description": "Given two integers a and b, Your task is to return a list containing their LCM and GCD.", "path": "02-mathematics/lcm-and-gcd.md", "href": "02-mathematics/lcm-and-gcd.md", "topic_order": "02"}, {"title": "LCM of two numbers", "topic": "Mathematics & number theory", "pattern": "GCD · overflow-safe multiplication", "difficulty": "Beginner", "language": "C++17", "description": "Given two positive integers a and b. Find the Least Common Multiple (LCM) of a and b. LCM of two numbers is the smallest number which can be divided by both numbers.", "path": "02-mathematics/lcm-of-two-numbers.md", "href": "02-mathematics/lcm-of-two-numbers.md", "topic_order": "02"}, {"title": "Print all prime numbers less than or equal to N", "topic": "Mathematics & number theory", "pattern": "Sieve of Eratosthenes", "difficulty": "Beginner", "language": "C++17", "description": "Given a number N, the task is to print all prime numbers less than or equal to N.", "path": "02-mathematics/print-all-prime-numbers-less-than-or-equal-to-n.md", "href": "02-mathematics/print-all-prime-numbers-less-than-or-equal-to-n.md", "topic_order": "02"}, {"title": "Print given digit in words", "topic": "Mathematics & number theory", "pattern": "Number-to-string conversion", "difficulty": "Beginner", "language": "C++17", "description": "Given a number N, the task is to convert every digit of the number into words.", "path": "02-mathematics/print-given-digit-in-words.md", "href": "02-mathematics/print-given-digit-in-words.md", "topic_order": "02"}, {"title": "Reverse digits of a number(Integer)", "topic": "Mathematics & number theory", "pattern": "Digit extraction · overflow checks", "difficulty": "Beginner", "language": "C++17", "description": "Given a signed 32-bit integer n, reverse its decimal digits. Return 0 if the reversed value is outside the signed 32-bit range.", "path": "02-mathematics/reverse-digits-of-a-number-integer.md", "href": "02-mathematics/reverse-digits-of-a-number-integer.md", "topic_order": "02"}, {"title": "Sum of Digits of a Number", "topic": "Mathematics & number theory", "pattern": "Digit extraction · accumulation", "difficulty": "Beginner", "language": "C++17", "description": "Given a number n, find the sum of its digits.", "path": "02-mathematics/sum-of-digits-of-a-number.md", "href": "02-mathematics/sum-of-digits-of-a-number.md", "topic_order": "02"}, {"title": "Print 1 To N Without Loop", "topic": "Recursion", "pattern": "Recursion · ascending output", "difficulty": "Beginner", "language": "C++17", "description": "Print numbers from 1 to n without using loops.", "path": "03-recursion/print-1-to-n-without-loop.md", "href": "03-recursion/print-1-to-n-without-loop.md", "topic_order": "03"}, {"title": "Print a name N times", "topic": "Recursion", "pattern": "Recursion · repeated action", "difficulty": "Beginner", "language": "C++17", "description": "Print the string GFG exactly n times without using a loop.", "path": "03-recursion/print-a-name-n-times.md", "href": "03-recursion/print-a-name-n-times.md", "topic_order": "03"}, {"title": "Print N to 1 without loop", "topic": "Recursion", "pattern": "Recursion · descending output", "difficulty": "Beginner", "language": "C++17", "description": "Print numbers from N down to 1, separated by spaces, without using loops.", "path": "03-recursion/print-n-to-1-without-loop.md", "href": "03-recursion/print-n-to-1-without-loop.md", "topic_order": "03"}, {"title": "Average of an array", "topic": "Arrays & matrices", "pattern": "Traversal · accumulation", "difficulty": "Beginner", "language": "C++17", "description": "Given a non-empty array of integers, return its arithmetic mean as a double. The implementation rejects an empty array.", "path": "04-arrays-and-matrices/average-of-an-array.md", "href": "04-arrays-and-matrices/average-of-an-array.md", "topic_order": "04"}, {"title": "Count Odd and Even", "topic": "Arrays & matrices", "pattern": "Single-pass counting", "difficulty": "Beginner", "language": "C++17", "description": "Given an array arr[] of positive integers. The task is to return the count of the number of odd and even elements in the array.", "path": "04-arrays-and-matrices/count-odd-and-even.md", "href": "04-arrays-and-matrices/count-odd-and-even.md", "topic_order": "04"}, {"title": "Find the maximum element in a Matrix", "topic": "Arrays & matrices", "pattern": "Nested traversal", "difficulty": "Beginner", "language": "C++17", "description": "Given an NxM matrix. The task is to find the maximum element in this matrix.", "path": "04-arrays-and-matrices/find-the-maximum-element-in-a-matrix.md", "href": "04-arrays-and-matrices/find-the-maximum-element-in-a-matrix.md", "topic_order": "04"}, {"title": "Segregate 0s and 1s in an array", "topic": "Arrays & matrices", "pattern": "Partition · two pointers", "difficulty": "Beginner", "language": "C++17", "description": "You are given an array of 0s and 1s in random order. Segregate 0s on left side and 1s on right side of the array [Basically you have to sort the array]. Traverse array only once.", "path": "04-arrays-and-matrices/segregate-0s-and-1s-in-an-array.md", "href": "04-arrays-and-matrices/segregate-0s-and-1s-in-an-array.md", "topic_order": "04"}, {"title": "Check if a word is present in a sentence", "topic": "Strings", "pattern": "Tokenization", "difficulty": "Beginner", "language": "C++17", "description": "Given a sentence and a target word, determine whether the target appears as a complete whitespace-delimited token, not merely as a substring.", "path": "05-strings/check-if-a-word-is-present-in-a-sentence.md", "href": "05-strings/check-if-a-word-is-present-in-a-sentence.md", "topic_order": "05"}, {"title": "Count vowels in a string", "topic": "Strings", "pattern": "Character classification · iteration and recursion", "difficulty": "Beginner", "language": "C++17", "description": "Given a string, count the occurrences of the vowels a, e, i, o, and u, case-insensitively. Both iterative and recursive methods are shown.", "path": "05-strings/count-vowels-in-a-string.md", "href": "05-strings/count-vowels-in-a-string.md", "topic_order": "05"}, {"title": "Display the Longest Name", "topic": "Strings", "pattern": "Single-pass maximum tracking", "difficulty": "Beginner", "language": "C++17", "description": "Given a list of names, return every name whose length equals the maximum name length. Preserve input order.", "path": "05-strings/display-the-longest-name.md", "href": "05-strings/display-the-longest-name.md", "topic_order": "05"}];
+const topicOrder = [...new Set(problems.map(p => p.topic))];
+let activeTopic = "All topics";
+const $ = id => document.getElementById(id);
+const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+function stats() {
+  const topics = new Set(problems.map(p => p.topic)).size;
+  const patterns = new Set(problems.flatMap(p => p.pattern.split("·").map(x => x.trim()).filter(Boolean))).size;
+  const beginner = problems.filter(p => p.difficulty.toLowerCase() === "beginner").length;
+  const entries = [[problems.length, "Problems"], [topics, "Topics"], [patterns, "Distinct pattern labels"], [beginner, "Beginner problems"]];
+  $("stats").innerHTML = entries.map(([n,label]) => `<div class="stat"><strong>${n}</strong><span>${label}</span></div>`).join("");
+}
+function topicButtons() {
+  const counts = Object.fromEntries(topicOrder.map(t => [t, problems.filter(p => p.topic === t).length]));
+  const buttons = [["All topics", problems.length], ...topicOrder.map(t => [t, counts[t]])];
+  $("topics").innerHTML = buttons.map(([t,n]) => `<button class="topic-btn ${activeTopic===t?"active":""}" data-topic="${esc(t)}">${esc(t)}<span>${n}</span></button>`).join("");
+  $("topics").querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => {
+    activeTopic = btn.dataset.topic; topicButtons(); render();
+  }));
+}
+function filtered() {
+  const query = $("search").value.trim().toLowerCase();
+  const sort = $("sort").value;
+  const result = problems.filter(p => {
+    const inTopic = activeTopic === "All topics" || p.topic === activeTopic;
+    const haystack = [p.title,p.topic,p.pattern,p.difficulty,p.description].join(" ").toLowerCase();
+    return inTopic && (!query || haystack.includes(query));
+  });
+  result.sort((a,b) => {
+    if (sort === "title") return a.title.localeCompare(b.title);
+    if (sort === "pattern") return a.pattern.localeCompare(b.pattern) || a.title.localeCompare(b.title);
+    if (sort === "difficulty") return a.difficulty.localeCompare(b.difficulty) || a.title.localeCompare(b.title);
+    return topicOrder.indexOf(a.topic)-topicOrder.indexOf(b.topic) || a.title.localeCompare(b.title);
+  });
+  return result;
+}
+function render() {
+  const result = filtered();
+  $("resultCount").textContent = `Showing ${result.length} of ${problems.length} problems`;
+  $("sortHint").textContent = `${activeTopic} · ${$("sort").selectedOptions[0].text.replace("Sort: ","").toLowerCase()} order`;
+  $("rows").innerHTML = result.map((p,i) => `<tr>
+    <td class="num">${String(i+1).padStart(2,"0")}</td>
+    <td class="problem"><a href="${esc(p.href)}">${esc(p.title)}</a><div class="desc">${esc(p.description)}</div></td>
+    <td><span class="topic-tag">${esc(p.topic)}</span></td>
+    <td class="pattern">${esc(p.pattern)}</td>
+    <td><span class="level">${esc(p.difficulty)}</span></td>
+  </tr>`).join("");
+  $("empty").hidden = result.length !== 0;
+}
+$("search").addEventListener("input", render);
+$("sort").addEventListener("change", render);
+$("showDesc").addEventListener("change", e => document.body.classList.toggle("show-desc", e.target.checked));
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName)) {
+    e.preventDefault(); $("search").focus();
+  }
+  if (e.key === "Escape" && document.activeElement === $("search")) {
+    $("search").value = ""; render(); $("search").blur();
+  }
+});
+stats(); topicButtons(); render();
+</script>
+</body>
+</html>
