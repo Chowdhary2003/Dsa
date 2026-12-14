@@ -1,8 +1,4 @@
-# Two pointers and partitioning
 
-Opposing pointers, same-direction pointers, in-place partitioning, and sorted-array pairing.
-
-**Problems:** 24
 
 ## Problem notes
 
@@ -30,10 +26,3 @@ Opposing pointers, same-direction pointers, in-place partitioning, and sorted-ar
 - [Two Sum](../02_two_pointers_and_partitioning/Two%20Sum.md)
 - [Two Sum - Pair with Given Sum](../02_two_pointers_and_partitioning/Two%20Sum%20-%20Pair%20with%20Given%20Sum.md)
 - [Union of two sorted arrays](../02_two_pointers_and_partitioning/Union%20of%20two%20sorted%20arrays.md)
-
-## How to study this section
-
-1. Identify the pattern before reading the implementation.
-2. Reconstruct the solution without looking at the code.
-3. Explain the invariant and complexity in your own words.
-4. Record the review result in [`../study/REVISION_TRACKER.csv`](../study/REVISION_TRACKER.csv).
