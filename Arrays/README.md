@@ -15,14 +15,3 @@
 | [Stacks and monotonic stacks](./10_stacks_and_monotonic_stack/README.md) | 3 | Stack-based array implementations and next-greater/span patterns. |
 | [Advanced structures and mathematical routines](./11_advanced_structures_and_math/README.md) | 6 | Specialized data structures, hashing at scale, bit/math utilities, and numerical routines. |
 
-
-## Key study files
-
-- [Learning roadmap](study/LEARNING_ROADMAP.md)
-- [Pattern playbook](study/PATTERN_PLAYBOOK.md)
-- [Revision system](study/REVISION_SYSTEM.md)
-- [Revision tracker (CSV)](study/REVISION_TRACKER.csv)
-- [Mistake log](study/MISTAKE_LOG.md)
-- [Content audit](study/CONTENT_AUDIT.md)
-- [Problem template](templates/PROBLEM_TEMPLATE.md)
-- [Contributing guide](CONTRIBUTING.md)
