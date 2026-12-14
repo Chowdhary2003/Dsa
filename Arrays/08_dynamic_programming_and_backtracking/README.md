@@ -1,8 +1,4 @@
-# Dynamic programming and backtracking
 
-State-based optimization, recurrence relations, and combinatorial search.
-
-**Problems:** 7
 
 ## Problem notes
 
@@ -14,9 +10,3 @@ State-based optimization, recurrence relations, and combinatorial search.
 - [Pascal's Triangle](../08_dynamic_programming_and_backtracking/Pascal%27s%20Triangle.md)
 - [Unique Paths](../08_dynamic_programming_and_backtracking/Unique%20Paths.md)
 
-## How to study this section
-
-1. Identify the pattern before reading the implementation.
-2. Reconstruct the solution without looking at the code.
-3. Explain the invariant and complexity in your own words.
-4. Record the review result in [`../study/REVISION_TRACKER.csv`](../study/REVISION_TRACKER.csv).
