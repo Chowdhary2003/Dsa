@@ -1,18 +1,3 @@
-# Priority Queues & Heaps — DSA Learning Repository
-
-A structured C++ study library for heap fundamentals, top-k selection, k-way merging, online data structures, and greedy scheduling.
-
-> **Scope:** All 18 source problem notes are retained. Their original problem statements, code snippets, examples, and existing wording remain in each reorganized note. The YAML metadata and learning checkpoints are additions; review findings are kept separate and explicitly labeled.
-
-## Start here
-
-1. Read [STUDY-ROADMAP.md](./STUDY-ROADMAP.md) in order.
-2. Use [PATTERN-CHEATSHEET.md](./PATTERN-CHEATSHEET.md) when choosing a data structure.
-3. Check [MANIFEST.md](./MANIFEST.md) for the complete source-to-folder mapping.
-4. Solve a problem before opening its code.
-5. Mark each attempt in [PROGRESS.md](./PROGRESS.md).
-6. Revise using [REVISION-CARDS.md](./REVISION-CARDS.md) and [REVISION-SYSTEM.md](./REVISION-SYSTEM.md).
-7. Review known defects and caveats in [CODE-REVIEW.md](./CODE-REVIEW.md).
 
 ## Repository map
 
@@ -60,17 +45,3 @@ A structured C++ study library for heap fundamentals, top-k selection, k-way mer
 - [Hand of Straights](./05-greedy-scheduling/hand-of-straights.md)
 - [Minimum Number of Refueling Stops](./05-greedy-scheduling/minimum-refueling-stops.md)
 - [Task Scheduler](./05-greedy-scheduling/task-scheduler.md)
-
-## Conventions
-
-Each problem note begins with YAML metadata (`id`, `topic`, `pattern`, `difficulty`, `language`, and review status) and ends with a learning checkpoint. The source note itself is preserved in between.
-
-- C++ snippets are not automatically assumed to be standalone translation units; some are judge-format fragments.
-- A note marked **inferred** has no complete source problem statement. Do not treat the inferred statement as original source material.
-- Complexity is stated in terms of the input sizes relevant to the problem. `N` typically means total input elements; `k` means the retained heap size or number of streams as stated.
-- Use `scripts/validate_repository.py` to check metadata and internal links.
-- Use `scripts/smoke_test_reference.sh` to compile and run the corrected reference examples (requires a C++17 compiler).
-
-## Next improvement target
-
-After each solve, add one original test case that targets a boundary condition and write down the heap invariant in one sentence. This improves retrieval and debugging more than collecting more snippets.
