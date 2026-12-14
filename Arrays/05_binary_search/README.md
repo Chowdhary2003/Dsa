@@ -1,8 +1,4 @@
-# Binary search and search on answer
 
-Search in sorted spaces, rotated arrays, matrices, and monotonic answer spaces.
-
-**Problems:** 28
 
 ## Problem notes
 
@@ -35,9 +31,3 @@ Search in sorted spaces, rotated arrays, matrices, and monotonic answer spaces.
 - [Single Element in a Sorted Array](../05_binary_search/Single%20Element%20in%20a%20Sorted%20Array.md)
 - [Split Array Largest Sum](../05_binary_search/split%20array%20largest%20sum.md)
 
-## How to study this section
-
-1. Identify the pattern before reading the implementation.
-2. Reconstruct the solution without looking at the code.
-3. Explain the invariant and complexity in your own words.
-4. Record the review result in [`../study/REVISION_TRACKER.csv`](../study/REVISION_TRACKER.csv).
