@@ -1,16 +1,3 @@
-# Sliding Window & Deque — Problem-Solving Repository
-
-A compact C++ knowledge base for **fixed windows, variable windows, frequency constraints, subarray counting, monotonic deques, and deque implementation**.
-
-**15 problems · 5 pattern groups · C++ · Markdown-first**
-
-## Start here
-
-1. Read [the pattern map](./PATTERN_MAP.md) before opening individual problems.
-2. Follow the [learning path](./LEARNING_PATH.md) for a deliberate progression.
-3. Use each problem's **invariant**, **worked example**, and **active-recall prompts** before looking at the code.
-4. Record confidence and dates in the [revision tracker](./REVISION_TRACKER.md).
-5. Use the [problem template](./PROBLEM_TEMPLATE.md) for every new note.
 
 ## Problem index
 
@@ -43,25 +30,3 @@ A compact C++ knowledge base for **fixed windows, variable windows, frequency co
 ### Deque Data Structure
 
 - [Implement Deque](./05-deque-data-structure/Implement%20Deque.md)
-
-## Repository tools and conventions
-
-- [Pattern map](./PATTERN_MAP.md) — choose a technique from the problem's constraints.
-- [Learning path](./LEARNING_PATH.md) — suggested order and mastery checkpoints.
-- [Revision workflow](./REVISION_WORKFLOW.md) — spaced repetition and session format.
-- [Revision tracker](./REVISION_TRACKER.md) — a lightweight progress board.
-- [Problem template](./PROBLEM_TEMPLATE.md) — consistent note structure.
-- [Contributing guide](./CONTRIBUTING.md) — rules for adding or editing solutions.
-- [Upgrade notes](./UPGRADE_NOTES.md) — what changed and what still needs verification.
-
-## Design principles
-
-- **Code is the reference implementation, not the explanation.** Learn the invariant first.
-- **One problem, one canonical note.** Related duplicates are cross-linked rather than silently merged.
-- **State assumptions explicitly.** Alphabet, input bounds, indexing, and invalid-input behavior belong in the note.
-- **Prefer active recall.** Reconstruct the approach before rereading the implementation.
-- **Keep the workflow low-friction.** Plain Markdown works in GitHub, VS Code, and Obsidian.
-
-## Validation
-
-Run `python tools/check_repository.py` and `python tools/check_cpp_snippets.py` from the repository root. The first checks the index, required note sections, relative Markdown links, and fenced-code balance. The second syntax-checks every C++ snippet in C++17 mode. Neither proves algorithmic correctness against all problem constraints.
