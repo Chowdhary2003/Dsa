@@ -1,8 +1,4 @@
-# Sliding window and contiguous windows
 
-Window expansion/shrinkage and counting or optimizing contiguous subarrays.
-
-**Problems:** 5
 
 ## Problem notes
 
@@ -12,9 +8,3 @@ Window expansion/shrinkage and counting or optimizing contiguous subarrays.
 - [Subarray with given sum](../03_sliding_window/Subarray%20with%20given%20sum.md)
 - [Number of Subarrays with Bounded Maximum](../03_sliding_window/umber%20of%20Subarrays%20with%20Bounded%20Maximum.md)
 
-## How to study this section
-
-1. Identify the pattern before reading the implementation.
-2. Reconstruct the solution without looking at the code.
-3. Explain the invariant and complexity in your own words.
-4. Record the review result in [`../study/REVISION_TRACKER.csv`](../study/REVISION_TRACKER.csv).
