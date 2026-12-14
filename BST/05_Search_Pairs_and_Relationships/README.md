@@ -1,8 +1,3 @@
-# Search Pairs and Relationships
-
-**3 notes** in this section.
-
-> Existing note bodies are retained as supplied. Review any assumptions and judge-specific signatures before relying on a solution.
 
 ## Notes
 
