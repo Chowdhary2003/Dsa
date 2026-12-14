@@ -1,8 +1,4 @@
-# Matrices and 2D arrays
 
-Matrix traversal, transformation, neighborhood processing, and 2D search.
-
-**Problems:** 13
 
 ## Problem notes
 
@@ -19,10 +15,3 @@ Matrix traversal, transformation, neighborhood processing, and 2D search.
 - [Spiral Matrix](../09_matrices_and_2d_arrays/Spiral%20Matrix.md)
 - [Sum Of Zeroes](../09_matrices_and_2d_arrays/Sum%20Of%20Zeroes.md)
 - [Transpose of Matrix](../09_matrices_and_2d_arrays/Transpose%20of%20Matrix.md)
-
-## How to study this section
-
-1. Identify the pattern before reading the implementation.
-2. Reconstruct the solution without looking at the code.
-3. Explain the invariant and complexity in your own words.
-4. Record the review result in [`../study/REVISION_TRACKER.csv`](../study/REVISION_TRACKER.csv).
