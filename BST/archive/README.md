@@ -1,1 +1,0 @@
-This is the uploaded index retained as historical source context. Its links refer to the original flat-folder layout and are not expected to resolve from this archive directory. Use the new root README and topic indexes for working navigation.
