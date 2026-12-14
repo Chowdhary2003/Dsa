@@ -1,18 +1,3 @@
-# Recursion & Backtracking — Problem Notebook
-
-A structured C++ notebook for **storing solutions, learning reusable patterns, and revising them through active recall**.
-
-- **39 problem notes** across 6 topic groups.
-- Existing problem statements, code snippets, examples, and embedded references have been retained in the individual notes.
-- Every note now has searchable metadata, a learning card, active-recall prompts, and a spaced-revision tracker.
-- Code snippets are reference material; they have **not** been compiled or algorithmically re-audited in this reorganization.
-
-## Start here
-
-1. [Pattern map](PATTERN_MAP.md) — choose a problem by the technique it teaches.
-2. [Revision workflow](REVISION_WORKFLOW.md) — use a repeatable learning and recall cycle.
-3. [Problem template](templates/PROBLEM_TEMPLATE.md) — keep future notes consistent.
-4. [Contribution guide](CONTRIBUTING.md) — naming, metadata, code, and note-quality rules.
 
 ## Problem index
 
@@ -72,26 +57,3 @@ A structured C++ notebook for **storing solutions, learning reusable patterns, a
 - [Quick sort](problems/06-divide-and-conquer-and-stacks/quick-sort.md)
 - [Reverse a stack (recursion)](problems/06-divide-and-conquer-and-stacks/reverse-stack-recursion.md)
 - [Sort a stack (recursion)](problems/06-divide-and-conquer-and-stacks/sort-stack-recursion.md)
-
-## Repository layout
-
-```text
-.
-├── problems/                 # One Markdown note per problem, grouped by topic
-├── templates/                # Reusable note template
-├── scripts/                  # Repository quality checks
-├── PATTERN_MAP.md             # Pattern-first navigation
-├── REVISION_WORKFLOW.md       # Study and spaced-repetition workflow
-├── CONTRIBUTING.md            # Rules for adding/updating notes
-└── README.md                  # Main index
-```
-
-## Quality checks
-
-Run the repository checker from the repository root:
-
-```bash
-python3 scripts/check_repo.py
-```
-
-The checker validates note metadata, Markdown code-fence balance, and local links. It does not compile C++ snippets or prove algorithmic correctness.
