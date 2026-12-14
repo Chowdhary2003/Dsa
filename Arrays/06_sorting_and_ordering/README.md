@@ -1,8 +1,4 @@
-# Sorting, ordering and permutations
 
-Elementary sorting, merge-based counting, permutation generation, and order-based problems.
-
-**Problems:** 14
 
 ## Problem notes
 
@@ -21,9 +17,3 @@ Elementary sorting, merge-based counting, permutation generation, and order-base
 - [Selection Sort](../06_sorting_and_ordering/Selection%20Sort.md)
 - [Smallest +ve Integer cannot represented as Sum](../06_sorting_and_ordering/Smallest%20%2Bve%20Integer%20cannot%20represented%20as%20Sum.md)
 
-## How to study this section
-
-1. Identify the pattern before reading the implementation.
-2. Reconstruct the solution without looking at the code.
-3. Explain the invariant and complexity in your own words.
-4. Record the review result in [`../study/REVISION_TRACKER.csv`](../study/REVISION_TRACKER.csv).
