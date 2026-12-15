@@ -6,27 +6,13 @@
 
 **A pattern-first roadmap for mastering array problems.**
 
-A focused, trackable collection of problems organized around the techniques and
-problem-solving patterns that appear again and again in data structures and algorithms.
+**11 topics** &nbsp; · &nbsp; **One step at a time**
 
-**11 topics** &nbsp; · &nbsp; **145 problems** &nbsp; · &nbsp; **One step at a time**
-
-[Explore topics](#topic-index) &nbsp; · &nbsp; [Open the problem tracker](#problem-tracker) &nbsp; · &nbsp; [How to use this roadmap](#how-to-use)
 
 </div>
 
 ---
 
-<a id="how-to-use"></a>
-## How to use this roadmap
-
-Work through the topics in order, or jump directly to the pattern you want to practise.
-Each topic links to its notes folder and to an individual checklist of problems.
-
-1. **Choose a pattern.** Start with a topic from the index and review its notes folder.
-2. **Attempt the problem.** Understand the constraints, try a direct approach, then look for a more efficient pattern.
-3. **Record the learning.** Capture the key idea, approach, complexity, and important edge cases in the problem note.
-4. **Update your progress.** Mark documentation and solving independently; revisit problems that still feel unfamiliar.
 
 ### Progress key
 
@@ -35,12 +21,6 @@ Each topic links to its notes folder and to an individual checklist of problems.
 | ✅ | Complete |
 | ☐ | Not yet complete |
 
-| Progress column | Mark it complete when… |
-|---|---|
-| **Documented** | You have written or updated the problem notes. |
-| **Solved** | You can solve the problem independently and explain the approach. |
-
-> **Keep the two checkpoints separate.** Writing notes is not the same as being able to solve a problem independently.
 
 ---
 
@@ -68,7 +48,6 @@ Use the topic links to jump to a checklist, or open its folder to browse the acc
 <a id="problem-tracker"></a>
 ## Problem tracker
 
-The tracker contains **145 problems across 11 topics**. Update the two status columns as your notes and independent problem-solving progress improve.
 
 <a id="array-fundamentals"></a>
 
@@ -351,8 +330,6 @@ The tracker contains **145 problems across 11 topics**. Update the two status co
 <div align="center">
 
 **Consistency beats intensity. One problem at a time.**
-
-Learn the pattern. Understand the trade-offs. Write it down. Solve it with confidence.
 
 [Back to top ↑](#top)
 
