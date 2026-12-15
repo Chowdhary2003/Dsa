@@ -1,33 +1,39 @@
 # Arrays — Problem Index
 
-**145 problems across 11 topics.** Each problem title opens its existing Markdown note.
+> A structured, trackable index of **145 problems across 11 topics**.
 
-Use the topic map to jump to a section, or use your viewer’s search (`Ctrl+F` / `Cmd+F`) to find a problem by name.
+Use the topic map to navigate by technique, or search this file with `Ctrl+F` / `Cmd+F` to find a problem by name. Each problem links to its existing Markdown note.
 
 ## Topic Overview
 
-| Topic | Problem Index | Directory |
-|---|---|---|
-| Array fundamentals | [View](#array-fundamentals) | [Open](Arrays/01_fundamentals/) |
-| Two pointers and partitioning | [View](#two-pointers-and-partitioning) | [Open](Arrays/02_two_pointers_and_partitioning/) |
-| Sliding window and contiguous windows | [View](#sliding-window-and-contiguous-windows) | [Open](Arrays/03_sliding_window/) |
-| Prefix sums and hashing | [View](#prefix-sums-and-hashing) | [Open](Arrays/04_prefix_sums_and_hashing/) |
-| Binary search and search on answer | [View](#binary-search-and-search-on-answer) | [Open](Arrays/05_binary_search/) |
-| Sorting, ordering and permutations | [View](#sorting-ordering-and-permutations) | [Open](Arrays/06_sorting_and_ordering/) |
-| Greedy algorithms and intervals | [View](#greedy-algorithms-and-intervals) | [Open](Arrays/07_greedy_and_intervals/) |
-| Dynamic programming and backtracking | [View](#dynamic-programming-and-backtracking) | [Open](Arrays/08_dynamic_programming_and_backtracking/) |
-| Matrices and 2D arrays | [View](#matrices-and-2d-arrays) | [Open](Arrays/09_matrices_and_2d_arrays/) |
-| Stacks and monotonic stacks | [View](#stacks-and-monotonic-stacks) | [Open](Arrays/10_stacks_and_monotonic_stack/) |
-| Advanced structures and mathematical routines | [View](#advanced-structures-and-mathematical-routines) | [Open](Arrays/11_advanced_structures_and_math/) |
+| # | Topic | Problems | Notes directory |
+|:--:|---|--:|---|
+| 01 | [Array Fundamentals](#array-fundamentals) | 21 | [Open](./01_fundamentals/) |
+| 02 | [Two pointers and partitioning](#two-pointers-and-partitioning) | 24 | [Open](./02_two_pointers_and_partitioning/) |
+| 03 | [Sliding window and contiguous windows](#sliding-window-and-contiguous-windows) | 5 | [Open](./03_sliding_window/) |
+| 04 | [Prefix sums and hashing](#prefix-sums-and-hashing) | 17 | [Open](./04_prefix_sums_and_hashing/) |
+| 05 | [Binary search and search on answer](#binary-search-and-search-on-answer) | 28 | [Open](./05_binary_search/) |
+| 06 | [Sorting, ordering and permutations](#sorting-ordering-and-permutations) | 14 | [Open](./06_sorting_and_ordering/) |
+| 07 | [Greedy algorithms and intervals](#greedy-algorithms-and-intervals) | 7 | [Open](./07_greedy_and_intervals/) |
+| 08 | [Dynamic programming and backtracking](#dynamic-programming-and-backtracking) | 7 | [Open](./08_dynamic_programming_and_backtracking/) |
+| 09 | [Matrices and 2D arrays](#matrices-and-2d-arrays) | 13 | [Open](./09_matrices_and_2d_arrays/) |
+| 10 | [Stacks and monotonic stacks](#stacks-and-monotonic-stacks) | 3 | [Open](./10_stacks_and_monotonic_stack/) |
+| 11 | [Advanced structures and mathematical routines](#advanced-structures-and-mathematical-routines) | 6 | [Open](./11_advanced_structures_and_math/) |
 
+## Progress Tracking
+
+| Column | Marking |
+|---|---|
+| **Noted** | `✅` = documented · `☐` = not yet documented |
+| **Solved** | `✅` = solved · `☐` = not yet solved |
+
+**Current progress:** 1 noted · 0 solved · 145 total problems.
 
 ---
 
-
-
-You can replace ☐ with ✅ as you progress.
-
 ## Array Fundamentals
+
+**21 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -53,14 +59,13 @@ You can replace ☐ with ✅ as you progress.
 | [Smallest Positive missing number](./01_fundamentals/Smallest%20Positive%20missing%20number.md) | ☐ | ☐ |
 | [Wave Array](./01_fundamentals/Wave%20Array.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-overview)
+[↑ Back to topic overview](#topic-overview)
 
-
-
-
+---
 
 ## Two pointers and partitioning
 
+**24 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -89,13 +94,13 @@ You can replace ☐ with ✅ as you progress.
 | [Two Sum - Pair with Given Sum](./02_two_pointers_and_partitioning/Two%20Sum%20-%20Pair%20with%20Given%20Sum.md) | ☐ | ☐ |
 | [Union of two sorted arrays](./02_two_pointers_and_partitioning/Union%20of%20two%20sorted%20arrays.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-overview)
+[↑ Back to topic overview](#topic-overview)
 
-
-
-
+---
 
 ## Sliding window and contiguous windows
+
+**5 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -105,12 +110,13 @@ You can replace ☐ with ✅ as you progress.
 | [Subarray with given sum](./03_sliding_window/Subarray%20with%20given%20sum.md) | ☐ | ☐ |
 | [Number of Subarrays with Bounded Maximum](./03_sliding_window/umber%20of%20Subarrays%20with%20Bounded%20Maximum.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
-
+---
 
 ## Prefix sums and hashing
+
+**17 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -132,12 +138,13 @@ You can replace ☐ with ✅ as you progress.
 | [Subarray with 0 sum](./04_prefix_sums_and_hashing/Subarray%20with%200%20sum.md) | ☐ | ☐ |
 | [Subarrays with equal 1s and 0s](./04_prefix_sums_and_hashing/Subarrays%20with%20equal%201s%20and%200s.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
-
+---
 
 ## Binary search and search on answer
+
+**28 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -170,12 +177,13 @@ You can replace ☐ with ✅ as you progress.
 | [Single Element in a Sorted Array](./05_binary_search/Single%20Element%20in%20a%20Sorted%20Array.md) | ☐ | ☐ |
 | [Split Array Largest Sum](./05_binary_search/split%20array%20largest%20sum.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
-
+---
 
 ## Sorting, ordering and permutations
+
+**14 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -194,11 +202,13 @@ You can replace ☐ with ✅ as you progress.
 | [Selection Sort](./06_sorting_and_ordering/Selection%20Sort.md) | ☐ | ☐ |
 | [Smallest +ve Integer cannot represented as Sum](./06_sorting_and_ordering/Smallest%20%2Bve%20Integer%20cannot%20represented%20as%20Sum.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
+---
 
 ## Greedy algorithms and intervals
+
+**7 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -210,12 +220,13 @@ You can replace ☐ with ✅ as you progress.
 | [Minimum Platforms](./07_greedy_and_intervals/Minimum%20Platforms.md) | ☐ | ☐ |
 | [Non-Decreasing Array](./07_greedy_and_intervals/Non-Decreasing%20Array.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
-
+---
 
 ## Dynamic programming and backtracking
+
+**7 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -227,12 +238,13 @@ You can replace ☐ with ✅ as you progress.
 | [Pascal's Triangle](./08_dynamic_programming_and_backtracking/Pascal%27s%20Triangle.md) | ☐ | ☐ |
 | [Unique Paths](./08_dynamic_programming_and_backtracking/Unique%20Paths.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
-
+---
 
 ## Matrices and 2D arrays
+
+**13 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -250,12 +262,13 @@ You can replace ☐ with ✅ as you progress.
 | [Sum Of Zeroes](./09_matrices_and_2d_arrays/Sum%20Of%20Zeroes.md) | ☐ | ☐ |
 | [Transpose of Matrix](./09_matrices_and_2d_arrays/Transpose%20of%20Matrix.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
-
+---
 
 ## Stacks and monotonic stacks
+
+**3 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -263,12 +276,13 @@ You can replace ☐ with ✅ as you progress.
 | [Next Greater Element](./10_stacks_and_monotonic_stack/Next%20Greater%20Element.md) | ☐ | ☐ |
 | [Stock span](./10_stacks_and_monotonic_stack/Stock%20span.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
 
-
-
+---
 
 ## Advanced structures and mathematical routines
+
+**6 problems**
 
 | Problem | Noted | Solved |
 |---|:---:|:---:|
@@ -279,4 +293,7 @@ You can replace ☐ with ✅ as you progress.
 | [Insert Delete GetRandom O(1) - Duplicates allowed](./11_advanced_structures_and_math/Insert%20Delete%20GetRandom%20O%281%29%20-%20Duplicates%20allowed.md) | ☐ | ☐ |
 | [Pow(x, n)](./11_advanced_structures_and_math/Pow%28x%2C%20n%29.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[↑ Back to topic overview](#topic-overview)
+
+---
+
