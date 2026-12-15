@@ -1,52 +1,80 @@
-# Array Problem Tracker
+<div align="center">
 
-> A structured practice roadmap covering **145 problems across 11 array and algorithm topics**.
+<h1>🧩 Array Problem Tracker</h1>
 
-Use this index to find problems by technique, open their notes, and track documentation and solving progress.
+<p><strong>A focused practice roadmap for arrays and core problem-solving patterns.</strong></p>
 
-## At a glance
+<p>
+  <img src="https://img.shields.io/badge/PROBLEMS-145-2563EB?style=for-the-badge&labelColor=111827" alt="145 problems">
+  <img src="https://img.shields.io/badge/TOPICS-11-7C3AED?style=for-the-badge&labelColor=111827" alt="11 topics">
+  <img src="https://img.shields.io/badge/DOCUMENTED-1%2F145-0F766E?style=for-the-badge&labelColor=111827" alt="1 of 145 documented">
+  <img src="https://img.shields.io/badge/SOLVED-0%2F145-475569?style=for-the-badge&labelColor=111827" alt="0 of 145 solved">
+</p>
 
-| Problems | Topics | Documented | Solved |
+<p>
+  <a href="#topic-index">Explore topics</a> ·
+  <a href="#progress-dashboard">View progress</a> ·
+  <a href="#how-to-use">How to use</a>
+</p>
+
+</div>
+
+---
+
+## Progress dashboard
+
+| 📚 Total problems | 🗂️ Topic areas | 📝 Documented | 🎯 Solved |
 |:---:|:---:|:---:|:---:|
 | **145** | **11** | **1 / 145** | **0 / 145** |
+| Across all topics | Techniques and patterns | **0.7% complete** | **0% complete** |
 
-## How to use this tracker
+> **Two independent milestones:** document a problem when its notes are ready; mark it solved when you can complete it independently. Either milestone can come first.
 
-1. Choose a topic from the [topic index](#topic-index).
-2. Open a problem note from its topic table.
-3. Mark **Documented** when you have written or organized the problem notes.
-4. Mark **Solved** after you can solve the problem independently.
+## How to use
 
-The two statuses are independent: a problem can be solved before its notes are documented, or documented before it is solved.
+1. **Choose a topic** from the [topic index](#topic-index).
+2. **Open a problem note** using its title or the topic's notes folder.
+3. **Update Documented** when you have written or organized the notes.
+4. **Update Solved** once you can solve the problem independently.
 
-### Status key
+### Status guide
 
-| Mark | Meaning |
+| Status | Meaning |
 |:---:|---|
 | ✅ | Complete |
 | ☐ | Not yet complete |
 
-## Topic Index
+---
+
+## Topic index
+
+Browse by technique. Select a topic to jump to its problem list, or open the notes folder directly.
 
 | # | Topic | Problems | Notes |
-|:--:|---|--:|---|
-| 01 | [Array Fundamentals](#array-fundamentals) | 21 | [Browse notes](./01_fundamentals/) |
-| 02 | [Two pointers and partitioning](#two-pointers-and-partitioning) | 24 | [Browse notes](./02_two_pointers_and_partitioning/) |
-| 03 | [Sliding window and contiguous windows](#sliding-window-and-contiguous-windows) | 5 | [Browse notes](./03_sliding_window/) |
-| 04 | [Prefix sums and hashing](#prefix-sums-and-hashing) | 17 | [Browse notes](./04_prefix_sums_and_hashing/) |
-| 05 | [Binary search and search on answer](#binary-search-and-search-on-answer) | 28 | [Browse notes](./05_binary_search/) |
-| 06 | [Sorting, ordering and permutations](#sorting-ordering-and-permutations) | 14 | [Browse notes](./06_sorting_and_ordering/) |
-| 07 | [Greedy algorithms and intervals](#greedy-algorithms-and-intervals) | 7 | [Browse notes](./07_greedy_and_intervals/) |
-| 08 | [Dynamic programming and backtracking](#dynamic-programming-and-backtracking) | 7 | [Browse notes](./08_dynamic_programming_and_backtracking/) |
-| 09 | [Matrices and 2D arrays](#matrices-and-2d-arrays) | 13 | [Browse notes](./09_matrices_and_2d_arrays/) |
-| 10 | [Stacks and monotonic stacks](#stacks-and-monotonic-stacks) | 3 | [Browse notes](./10_stacks_and_monotonic_stack/) |
-| 11 | [Advanced structures and mathematical routines](#advanced-structures-and-mathematical-routines) | 6 | [Browse notes](./11_advanced_structures_and_math/) |
+|:--:|---|---:|---|
+| 01 | [Array Fundamentals](#array-fundamentals) | 21 | [Open folder ↗](./01_fundamentals/) |
+| 02 | [Two pointers and partitioning](#two-pointers-and-partitioning) | 24 | [Open folder ↗](./02_two_pointers_and_partitioning/) |
+| 03 | [Sliding window and contiguous windows](#sliding-window-and-contiguous-windows) | 5 | [Open folder ↗](./03_sliding_window/) |
+| 04 | [Prefix sums and hashing](#prefix-sums-and-hashing) | 17 | [Open folder ↗](./04_prefix_sums_and_hashing/) |
+| 05 | [Binary search and search on answer](#binary-search-and-search-on-answer) | 28 | [Open folder ↗](./05_binary_search/) |
+| 06 | [Sorting, ordering and permutations](#sorting-ordering-and-permutations) | 14 | [Open folder ↗](./06_sorting_and_ordering/) |
+| 07 | [Greedy algorithms and intervals](#greedy-algorithms-and-intervals) | 7 | [Open folder ↗](./07_greedy_and_intervals/) |
+| 08 | [Dynamic programming and backtracking](#dynamic-programming-and-backtracking) | 7 | [Open folder ↗](./08_dynamic_programming_and_backtracking/) |
+| 09 | [Matrices and 2D arrays](#matrices-and-2d-arrays) | 13 | [Open folder ↗](./09_matrices_and_2d_arrays/) |
+| 10 | [Stacks and monotonic stacks](#stacks-and-monotonic-stacks) | 3 | [Open folder ↗](./10_stacks_and_monotonic_stack/) |
+| 11 | [Advanced structures and mathematical routines](#advanced-structures-and-mathematical-routines) | 6 | [Open folder ↗](./11_advanced_structures_and_math/) |
 
 ---
 
-## Array Fundamentals
+## Problem lists
 
-**21 problems** · [Browse notes](./01_fundamentals/)
+Each topic opens independently to keep the page easy to scan. Expand a section to view its problems and update the two status columns.
+
+<a id="array-fundamentals"></a>
+<details>
+<summary><strong>01 · Array Fundamentals</strong> &nbsp; <code>21 problems</code></summary>
+
+**Notes folder:** [Open Array Fundamentals notes ↗](./01_fundamentals/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -74,11 +102,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Two pointers and partitioning
+<a id="two-pointers-and-partitioning"></a>
+<details>
+<summary><strong>02 · Two pointers and partitioning</strong> &nbsp; <code>24 problems</code></summary>
 
-**24 problems** · [Browse notes](./02_two_pointers_and_partitioning/)
+**Notes folder:** [Open Two pointers and partitioning notes ↗](./02_two_pointers_and_partitioning/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -109,11 +139,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Sliding window and contiguous windows
+<a id="sliding-window-and-contiguous-windows"></a>
+<details>
+<summary><strong>03 · Sliding window and contiguous windows</strong> &nbsp; <code>5 problems</code></summary>
 
-**5 problems** · [Browse notes](./03_sliding_window/)
+**Notes folder:** [Open Sliding window and contiguous windows notes ↗](./03_sliding_window/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -125,11 +157,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Prefix sums and hashing
+<a id="prefix-sums-and-hashing"></a>
+<details>
+<summary><strong>04 · Prefix sums and hashing</strong> &nbsp; <code>17 problems</code></summary>
 
-**17 problems** · [Browse notes](./04_prefix_sums_and_hashing/)
+**Notes folder:** [Open Prefix sums and hashing notes ↗](./04_prefix_sums_and_hashing/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -153,11 +187,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Binary search and search on answer
+<a id="binary-search-and-search-on-answer"></a>
+<details>
+<summary><strong>05 · Binary search and search on answer</strong> &nbsp; <code>28 problems</code></summary>
 
-**28 problems** · [Browse notes](./05_binary_search/)
+**Notes folder:** [Open Binary search and search on answer notes ↗](./05_binary_search/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -192,11 +228,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Sorting, ordering and permutations
+<a id="sorting-ordering-and-permutations"></a>
+<details>
+<summary><strong>06 · Sorting, ordering and permutations</strong> &nbsp; <code>14 problems</code></summary>
 
-**14 problems** · [Browse notes](./06_sorting_and_ordering/)
+**Notes folder:** [Open Sorting, ordering and permutations notes ↗](./06_sorting_and_ordering/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -217,11 +255,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Greedy algorithms and intervals
+<a id="greedy-algorithms-and-intervals"></a>
+<details>
+<summary><strong>07 · Greedy algorithms and intervals</strong> &nbsp; <code>7 problems</code></summary>
 
-**7 problems** · [Browse notes](./07_greedy_and_intervals/)
+**Notes folder:** [Open Greedy algorithms and intervals notes ↗](./07_greedy_and_intervals/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -235,11 +275,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Dynamic programming and backtracking
+<a id="dynamic-programming-and-backtracking"></a>
+<details>
+<summary><strong>08 · Dynamic programming and backtracking</strong> &nbsp; <code>7 problems</code></summary>
 
-**7 problems** · [Browse notes](./08_dynamic_programming_and_backtracking/)
+**Notes folder:** [Open Dynamic programming and backtracking notes ↗](./08_dynamic_programming_and_backtracking/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -253,11 +295,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Matrices and 2D arrays
+<a id="matrices-and-2d-arrays"></a>
+<details>
+<summary><strong>09 · Matrices and 2D arrays</strong> &nbsp; <code>13 problems</code></summary>
 
-**13 problems** · [Browse notes](./09_matrices_and_2d_arrays/)
+**Notes folder:** [Open Matrices and 2D arrays notes ↗](./09_matrices_and_2d_arrays/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -277,11 +321,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Stacks and monotonic stacks
+<a id="stacks-and-monotonic-stacks"></a>
+<details>
+<summary><strong>10 · Stacks and monotonic stacks</strong> &nbsp; <code>3 problems</code></summary>
 
-**3 problems** · [Browse notes](./10_stacks_and_monotonic_stack/)
+**Notes folder:** [Open Stacks and monotonic stacks notes ↗](./10_stacks_and_monotonic_stack/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -291,11 +337,13 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
----
+</details>
 
-## Advanced structures and mathematical routines
+<a id="advanced-structures-and-mathematical-routines"></a>
+<details>
+<summary><strong>11 · Advanced structures and mathematical routines</strong> &nbsp; <code>6 problems</code></summary>
 
-**6 problems** · [Browse notes](./11_advanced_structures_and_math/)
+**Notes folder:** [Open Advanced structures and mathematical routines notes ↗](./11_advanced_structures_and_math/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -308,10 +356,18 @@ The two statuses are independent: a problem can be solved before its notes are d
 
 [↑ Back to topic index](#topic-index)
 
+</details>
+
 ---
 
-## Keeping the tracker accurate
+## Keep the tracker accurate
 
 - Keep each problem title and relative link aligned with its note file.
-- Update the summary counts whenever problems are added or removed.
-- Preserve the two status columns independently.
+- Update the dashboard totals whenever problems are added or removed.
+- Maintain **Documented** and **Solved** independently.
+
+<div align="center">
+
+<sub>One problem at a time. Consistent practice over time.</sub>
+
+</div>
