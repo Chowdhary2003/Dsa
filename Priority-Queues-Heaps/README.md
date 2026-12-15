@@ -1,57 +1,158 @@
-# Priority Queues & Heaps — Problem Dashboard
 
-**18 problems · 5 topics · C++**
+<a id="top"></a>
 
-[Open the progress tracker](./PROGRESS.md) · Browse the topic folders below.
+<div align="center">
 
-## Topic overview
+# Priority Queues & Heaps
+### A Structured Journey Through Priority Queues & Heap Problems
 
-| Topic | Problems | Folder |
-|---|---:|---|
-| Heap fundamentals | 4 | [`01-heap-fundamentals/`](./01-heap-fundamentals/) |
-| Top K & selection | 6 | [`02-top-k-and-selection/`](./02-top-k-and-selection/) |
-| K-way merge & aggregation | 3 | [`03-k-way-merge-and-aggregation/`](./03-k-way-merge-and-aggregation/) |
-| Streaming & online | 2 | [`04-streaming-and-online/`](./04-streaming-and-online/) |
-| Greedy scheduling | 3 | [`05-greedy-scheduling/`](./05-greedy-scheduling/) |
+**Learn · Understand · Implement · Practice · Master**
 
-**Difficulty:** 3 Easy · 11 Medium · 4 Hard
+<p>
+  <img src="https://img.shields.io/badge/Topics--2ea44f?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/Problems--2563eb?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Structures-f59e0b?style=for-the-badge&logo=tree&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-In%20Progress-8b5cf6?style=for-the-badge" />
+</p>
 
-**Supporting code:** [`reference/`](./reference/) contains 2 C++ reference examples.
+</div>
 
-## Complete problem index
+---
 
-| # | Problem | Topic | Main pattern | Level |
-|---:|---|---|---|---|
-| 1 | [Implement Max Heap](./01-heap-fundamentals/implement-max-heap.md) | Heap fundamentals | Binary max-heap | Medium |
-| 2 | [Implement a priority queue](./01-heap-fundamentals/implement-priority-queue.md) | Heap fundamentals | Binary max-heap | Medium |
-| 3 | [Min heap](./01-heap-fundamentals/min-heap-implementation.md) | Heap fundamentals | Binary min-heap | Easy |
-| 4 | [Convert Min-Heap to Max-Heap](./01-heap-fundamentals/min-heap-to-max-heap.md) | Heap fundamentals | Bottom-up heapify | Easy |
-| 5 | [K Closest Points to Origin](./02-top-k-and-selection/k-closest-points.md) | Top K & selection | Bounded max-heap | Medium |
-| 6 | [Kth Largest Element in an Array](./02-top-k-and-selection/kth-largest-element-in-array.md) | Top K & selection | Bounded min-heap | Medium |
-| 7 | [Kth largest subarray sum](./02-top-k-and-selection/kth-largest-subarray-sum.md) | Top K & selection | Enumerate + bounded min-heap | Hard |
-| 8 | [Kth smallest & largest element](./02-top-k-and-selection/kth-smallest-largest-quickselect.md) | Top K & selection | Quickselect / partition | Medium |
-| 9 | [Maximum Sum Combination](./02-top-k-and-selection/maximum-sum-combinations.md) | Top K & selection | Best-first search + max-heap | Hard |
-| 10 | [Top K Frequent Elements](./02-top-k-and-selection/top-k-frequent-elements.md) | Top K & selection | Frequency map + bounded min-heap | Medium |
-| 11 | [Connect N Ropes With Minimum Cost](./03-k-way-merge-and-aggregation/connect-n-ropes-minimum-cost.md) | K-way merge | Repeated two-minimum extraction | Easy |
-| 12 | [Merge K Sorted Arrays](./03-k-way-merge-and-aggregation/merge-k-sorted-arrays.md) | K-way merge | K-way merge + min-heap | Medium |
-| 13 | [Merge k Sorted Lists](./03-k-way-merge-and-aggregation/merge-k-sorted-lists.md) | K-way merge | K-way merge + min-heap | Hard |
-| 14 | [Find Median from Data Stream](./04-streaming-and-online/find-median-from-data-stream.md) | Streaming & online | Two heaps | Hard |
-| 15 | [Kth Largest Element in a Stream](./04-streaming-and-online/kth-largest-in-stream.md) | Streaming & online | Fixed-size min-heap | Medium |
-| 16 | [Hand of Straights](./05-greedy-scheduling/hand-of-straights.md) | Greedy scheduling | Greedy frequency map | Medium |
-| 17 | [Minimum Number of Refueling Stops](./05-greedy-scheduling/minimum-refueling-stops.md) | Greedy scheduling | Greedy + max-heap | Medium |
-| 18 | [Task Scheduler](./05-greedy-scheduling/task-scheduler.md) | Greedy scheduling | Frequency counting / greedy bound | Medium |
+## 📊 Progress Dashboard
 
-## How to use this page
+| Indicator | Status | Description |
+|:---:|---|---|
+| ⬜ | Pending | Not yet completed |
+| ✅ | Completed | Successfully completed |
+| 📝 | Documented | Approach, observations, and important notes recorded |
+| 💻 | Solved | Problem solved independently |
 
-- **Scan:** use the single index above to compare every problem, topic, pattern and difficulty.
-- **Jump:** select a problem title to open its full statement, code, test cases and learning checkpoint.
-- **Find:** use your browser's Find command (`Ctrl+F` / `Cmd+F`) for a title or pattern.
-- **Track:** use [`PROGRESS.md`](./PROGRESS.md) for attempts, independent solves and revision history.
+---
 
-## Adding a problem
+## 🧭 Topic Navigation
 
-1. Add the problem file to the appropriate topic folder.
-2. Add one row for it to the problem index above.
-3. Add its progress row to [`PROGRESS.md`](./PROGRESS.md).
+| # | Topic | Folder |
+|:---:|---|:---:|
+| **01** | [Heap Fundamentals](#01--heap-fundamentals) | [📂 Explore](./01-heap-fundamentals) |
+| **02** | [Top K and Selection](#02--top-k-and-selection) | [📂 Explore](./02-top-k-and-selection) |
+| **03** | [K-way Merge and Aggregation](#03--k-way-merge-and-aggregation) | [📂 Explore](./03-k-way-merge-and-aggregation) |
+| **04** | [Streaming and Online](#04--streaming-and-online) | [📂 Explore](./04-streaming-and-online) |
+| **05** | [Greedy Scheduling](#05--greedy-scheduling) | [📂 Explore](./05-greedy-scheduling) |
 
-Keep each problem's frontmatter `topic`, `pattern` and `difficulty` aligned with the dashboard row. This is a plain GitHub Markdown index: no workflow, script, Pages site, extension or external service is required. The index is updated manually when you add a problem.
+
+---
+
+
+## ✅ Problem Tracker
+
+### 01 · Heap Fundamentals
+
+📂 **[Explore](./01-heap-fundamentals)**
+
+| # | Problem | 📝 Documented | 💻 Solved |
+|:---:|---|:---:|:---:|
+| 01 | [Implement Max Heap](./01-heap-fundamentals/implement-max-heap.md) | ⬜ | ⬜ |
+| 02 | [Implement a priority queue](./01-heap-fundamentals/implement-priority-queue.md) | ⬜ | ⬜ |
+| 03 | [Min heap](./01-heap-fundamentals/min-heap-implementation.md) | ⬜ | ⬜ |
+| 04 | [Convert Min-Heap to Max-Heap](./01-heap-fundamentals/min-heap-to-max-heap.md) | ⬜ | ⬜ |
+
+<div align="right">
+
+[⬆️ Back to Topics](#-topic-navigation) · [🏠 Back to Top](#top)
+
+</div>
+
+---
+
+### 02 · Top K and Selection
+
+📂 **[Explore](./02-top-k-and-selection)**
+
+| # | Problem | 📝 Documented | 💻 Solved |
+|:---:|---|:---:|:---:|
+| 01 | [K Closest Points to Origin](./02-top-k-and-selection/k-closest-points.md) | ⬜ | ⬜ |
+| 02 | [Kth Largest Element in an Array](./02-top-k-and-selection/kth-largest-element-in-array.md) | ⬜ | ⬜ |
+| 03 | [Kth largest subarray sum](./02-top-k-and-selection/kth-largest-subarray-sum.md) | ⬜ | ⬜ |
+| 04 | [Kth smallest & largest element](./02-top-k-and-selection/kth-smallest-largest-quickselect.md) | ⬜ | ⬜ |
+| 05 | [Maximum Sum Combination](./02-top-k-and-selection/maximum-sum-combinations.md) | ⬜ | ⬜ |
+| 06 | [Top K Frequent Elements](./02-top-k-and-selection/top-k-frequent-elements.md) | ⬜ | ⬜ |
+
+<div align="right">
+
+[⬆️ Back to Topics](#-topic-navigation) · [🏠 Back to Top](#top)
+
+</div>
+
+---
+
+### 03 · K-Way Merge and Aggregation
+
+📂 **[Explore](./03-k-way-merge-and-aggregation)**
+
+| # | Problem | 📝 Documented | 💻 Solved |
+|:---:|---|:---:|:---:|
+| 01 | [Connect N Ropes With Minimum Cost](./03-k-way-merge-and-aggregation/connect-n-ropes-minimum-cost.md) | ⬜ | ⬜ |
+| 02 | [Merge K Sorted Arrays](./03-k-way-merge-and-aggregation/merge-k-sorted-arrays.md) | ⬜ | ⬜ |
+| 03 | [Merge k Sorted Lists](./03-k-way-merge-and-aggregation/merge-k-sorted-lists.md) | ⬜ | ⬜ |
+
+<div align="right">
+
+[⬆️ Back to Topics](#-topic-navigation) · [🏠 Back to Top](#top)
+
+</div>
+
+---
+
+### 04 · Streaming and Online
+
+📂 **[Explore](./04-streaming-and-online)**
+
+| # | Problem | 📝 Documented | 💻 Solved |
+|:---:|---|:---:|:---:|
+| 01 | [Find Median from Data Stream](./04-streaming-and-online/find-median-from-data-stream.md) | ⬜ | ⬜ |
+| 02 | [Kth Largest Element in a Stream](./04-streaming-and-online/kth-largest-in-stream.md) | ⬜ | ⬜ |
+
+<div align="right">
+
+[⬆️ Back to Topics](#-topic-navigation) · [🏠 Back to Top](#top)
+
+</div>
+
+---
+
+### 05 · Greedy Scheduling
+
+📂 **[Explore](./05-greedy-scheduling)**
+
+| # | Problem | 📝 Documented | 💻 Solved |
+|:---:|---|:---:|:---:|
+| 01 | [Hand of Straights](./05-greedy-scheduling/hand-of-straights.md) | ⬜ | ⬜ |
+| 02 | [Minimum Number of Refueling Stops](./05-greedy-scheduling/minimum-refueling-stops.md) | ⬜ | ⬜ |
+| 03 | [Task Scheduler](./05-greedy-scheduling/task-scheduler.md) | ⬜ | ⬜ |
+
+<div align="right">
+
+[⬆️ Back to Topics](#-topic-navigation) · [🏠 Back to Top](#top)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌿 Keep Growing!
+
+**One problem at a time. One concept at a time. One node at a time.**
+
+*Consistency beats intensity. Keep learning, keep solving!* 🚀
+
+<br>
+
+[⬆️ Back to Top](#top)
+
+---
+
+<sub>Priority Queues & Heaps | Learn · Practice · Improve · Repeat</sub>
+
+</div>
