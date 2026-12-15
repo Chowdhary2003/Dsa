@@ -2,8 +2,8 @@
 
 <div align="center">
 
-# 🌳 Binary Search Tree
-### A Structured Journey Through BST Problems
+# 🌳 Basics
+### A Structured Journey Through Basic Problems
 
 **Learn · Understand · Implement · Practice · Master**
 
