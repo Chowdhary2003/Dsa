@@ -375,6 +375,6 @@
 
 ---
 
-<sub>🌳 Binary Search Tree | Learn · Practice · Improve · Repeat</sub>
+<sub>Arrays | Learn · Practice · Improve · Repeat</sub>
 
 </div>
