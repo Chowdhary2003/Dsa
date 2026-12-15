@@ -53,11 +53,11 @@
 
 | # | Problem | 📝 Documented | 💻 Solved |
 |:---:|---|:---:|:---:|
-| 01 | [Check if a number is odd or even](problems/01-bit-basics/check-odd-even.md) | ⬜ | ⬜ |
-| 02 | [Check whether the K-th bit is set](problems/01-bit-basics/kth-bit.md) | ⬜ | ⬜ |
-| 03 | [Minimum Bit Flips to Convert Number](problems/01-bit-basics/minimum-bit-flips.md) | ⬜ | ⬜ |
-| 04 | [Power of Two](problems/01-bit-basics/power-of-two.md) | ⬜ | ⬜ |
-| 05 | [Set the rightmost unset bit](problems/01-bit-basics/set-rightmost-unset-bit.md) | ⬜ | ⬜ |
+| 01 | [Check if a number is odd or even](01-bit-basics/check-odd-even.md) | ⬜ | ⬜ |
+| 02 | [Check whether the K-th bit is set](01-bit-basics/kth-bit.md) | ⬜ | ⬜ |
+| 03 | [Minimum Bit Flips to Convert Number](01-bit-basics/minimum-bit-flips.md) | ⬜ | ⬜ |
+| 04 | [Power of Two](01-bit-basics/power-of-two.md) | ⬜ | ⬜ |
+| 05 | [Set the rightmost unset bit](01-bit-basics/set-rightmost-unset-bit.md) | ⬜ | ⬜ |
 
 <div align="right">
 
@@ -73,11 +73,11 @@
 
 | # | Problem | 📝 Documented | 💻 Solved |
 |:---:|---|:---:|:---:|
-| 01 | [Single Number](problems/02-xor-patterns/single-number.md) | ⬜ | ⬜ |
-| 02 | [Single Number II](problems/02-xor-patterns/single-number-ii.md) | ⬜ | ⬜ |
-| 03 | [Single Number III](problems/02-xor-patterns/single-number-iii.md) | ⬜ | ⬜ |
-| 04 | [Find Two Numbers with Odd Occurrences](problems/02-xor-patterns/two-odd-occurrences.md) | ⬜ | ⬜ |
-| 05 | [Find XOR of Numbers from L to R](problems/02-xor-patterns/xor-range.md) | ⬜ | ⬜ |
+| 01 | [Single Number](02-xor-patterns/single-number.md) | ⬜ | ⬜ |
+| 02 | [Single Number II](02-xor-patterns/single-number-ii.md) | ⬜ | ⬜ |
+| 03 | [Single Number III](02-xor-patterns/single-number-iii.md) | ⬜ | ⬜ |
+| 04 | [Find Two Numbers with Odd Occurrences](02-xor-patterns/two-odd-occurrences.md) | ⬜ | ⬜ |
+| 05 | [Find XOR of Numbers from L to R](02-xor-patterns/xor-range.md) | ⬜ | ⬜ |
 
 <div align="right">
 
@@ -93,8 +93,8 @@
 
 | # | Problem | 📝 Documented | 💻 Solved |
 |:---:|---|:---:|:---:|
-| 01 | [Maximum AND Value](problems/03-bitmasks-and-subsets/maximum-and-value.md) | ⬜ | ⬜ |
-| 02 | [Subsets (Power Set)](problems/03-bitmasks-and-subsets/subsets-power-set.md) | ⬜ | ⬜ |
+| 01 | [Maximum AND Value](03-bitmasks-and-subsets/maximum-and-value.md) | ⬜ | ⬜ |
+| 02 | [Subsets (Power Set)](03-bitmasks-and-subsets/subsets-power-set.md) | ⬜ | ⬜ |
 
 <div align="right">
 
@@ -110,9 +110,9 @@
 
 | # | Problem | 📝 Documented | 💻 Solved |
 |:---:|---|:---:|:---:|
-| 01 | [Swap Two Numbers Without a Temporary Variable](problems/04-bitwise-arithmetic/swap-two-numbers.md) | ⬜ | ⬜ |
-| 02 | [Divide Two Integers](problems/04-bitwise-arithmetic/divide-two-integers.md) | ⬜ | ⬜ |
-| 03 | [Pow(x, n)](problems/04-bitwise-arithmetic/pow-x-n.md) | ⬜ | ⬜ |
+| 01 | [Swap Two Numbers Without a Temporary Variable](04-bitwise-arithmetic/swap-two-numbers.md) | ⬜ | ⬜ |
+| 02 | [Divide Two Integers](04-bitwise-arithmetic/divide-two-integers.md) | ⬜ | ⬜ |
+| 03 | [Pow(x, n)](04-bitwise-arithmetic/pow-x-n.md) | ⬜ | ⬜ |
 
 <div align="right">
 
@@ -128,10 +128,10 @@
 
 | # | Problem | 📝 Documented | 💻 Solved |
 |:---:|---|:---:|:---:|
-| 01 | [All Divisors of a Number](problems/05-number-theory/all-divisors.md) | ⬜ | ⬜ |
-| 02 | [Count Primes (Sieve of Eratosthenes)](problems/05-number-theory/count-primes.md) | ⬜ | ⬜ |
-| 03 | [Count Total Set Bits](problems/05-number-theory/count-total-set-bits.md) | ⬜ | ⬜ |
-| 04 | [Print Prime Factors of a Number](problems/05-number-theory/print-prime-factors.md) | ⬜ | ⬜ |
+| 01 | [All Divisors of a Number](05-number-theory/all-divisors.md) | ⬜ | ⬜ |
+| 02 | [Count Primes (Sieve of Eratosthenes)](05-number-theory/count-primes.md) | ⬜ | ⬜ |
+| 03 | [Count Total Set Bits](05-number-theory/count-total-set-bits.md) | ⬜ | ⬜ |
+| 04 | [Print Prime Factors of a Number](05-number-theory/print-prime-factors.md) | ⬜ | ⬜ |
 
 <div align="right">
 
