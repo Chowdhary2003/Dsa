@@ -53,7 +53,7 @@ You can replace ☐ with ✅ as you progress.
 | [Smallest Positive missing number](./01_fundamentals/Smallest%20Positive%20missing%20number.md) | ☐ | ☐ |
 | [Wave Array](./01_fundamentals/Wave%20Array.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[Back to topic map](#topic-overview)
 
 
 
@@ -89,7 +89,7 @@ You can replace ☐ with ✅ as you progress.
 | [Two Sum - Pair with Given Sum](./02_two_pointers_and_partitioning/Two%20Sum%20-%20Pair%20with%20Given%20Sum.md) | ☐ | ☐ |
 | [Union of two sorted arrays](./02_two_pointers_and_partitioning/Union%20of%20two%20sorted%20arrays.md) | ☐ | ☐ |
 
-[Back to topic map](#topic-map)
+[Back to topic map](#topic-overview)
 
 
 
