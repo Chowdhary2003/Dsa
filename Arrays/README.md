@@ -7,27 +7,12 @@
 **A pattern-based problem-solving roadmap**
 
 A structured collection of array problems, organized by recurring techniques.
-Use the topic index to navigate, the notes folders to capture what you learn, and the tracker to measure progress.
 
 [Explore topics](#topic-index) &nbsp;·&nbsp; [Open problem tracker](#problem-tracker)
-
-<table>
-  <tr>
-    <td align="center"><strong>145</strong><br><sub>Problems</sub></td>
-    <td align="center"><strong>11</strong><br><sub>Topics</sub></td>
-    <td align="center"><strong>2</strong><br><sub>Progress checkpoints</sub></td>
-  </tr>
-</table>
 
 </div>
 
 ---
-
-## How to use this tracker
-
-1. **Choose a topic** from the index below and open its problem list.
-2. **Open a problem** to study it or add your notes in the corresponding folder.
-3. **Update both statuses** as you work. Documentation and solving are tracked independently.
 
 ## Progress key
 
@@ -44,23 +29,23 @@ Use the topic index to navigate, the notes folders to capture what you learn, an
 <a id="topic-index"></a>
 ## Topic index
 
-Browse by problem-solving pattern. Select a **topic** to jump to its tracker, or open **notes** to visit that topic’s folder.
+Select a **topic** to jump to its tracker, or open **notes** to visit that topic’s folder.
 
-| # | Topic | Problems | Notes |
-|:--:|---|--:|:--:|
-| 01 | [01 · Array Fundamentals](#array-fundamentals) | 21 | [Open folder ↗](./01_fundamentals/) |
-| 02 | [02 · Two pointers and partitioning](#two-pointers-and-partitioning) | 24 | [Open folder ↗](./02_two_pointers_and_partitioning/) |
-| 03 | [03 · Sliding window and contiguous windows](#sliding-window-and-contiguous-windows) | 5 | [Open folder ↗](./03_sliding_window/) |
-| 04 | [04 · Prefix sums and hashing](#prefix-sums-and-hashing) | 17 | [Open folder ↗](./04_prefix_sums_and_hashing/) |
-| 05 | [05 · Binary search and search on answer](#binary-search-and-search-on-answer) | 28 | [Open folder ↗](./05_binary_search/) |
-| 06 | [06 · Sorting, ordering and permutations](#sorting-ordering-and-permutations) | 14 | [Open folder ↗](./06_sorting_and_ordering/) |
-| 07 | [07 · Greedy algorithms and intervals](#greedy-algorithms-and-intervals) | 7 | [Open folder ↗](./07_greedy_and_intervals/) |
-| 08 | [08 · Dynamic programming and backtracking](#dynamic-programming-and-backtracking) | 7 | [Open folder ↗](./08_dynamic_programming_and_backtracking/) |
-| 09 | [09 · Matrices and 2D arrays](#matrices-and-2d-arrays) | 13 | [Open folder ↗](./09_matrices_and_2d_arrays/) |
-| 10 | [10 · Stacks and monotonic stacks](#stacks-and-monotonic-stacks) | 3 | [Open folder ↗](./10_stacks_and_monotonic_stack/) |
-| 11 | [11 · Advanced structures and mathematical routines](#advanced-structures-and-mathematical-routines) | 6 | [Open folder ↗](./11_advanced_structures_and_math/) |
+| # | Topic | Notes |
+|:--:|---|:--:|
+| 01 | [Array Fundamentals](#array-fundamentals) | [Open folder ↗](./01_fundamentals/) |
+| 02 | [Two pointers and partitioning](#two-pointers-and-partitioning) | [Open folder ↗](./02_two_pointers_and_partitioning/) |
+| 03 | [Sliding window and contiguous windows](#sliding-window-and-contiguous-windows) | [Open folder ↗](./03_sliding_window/) |
+| 04 | [Prefix sums and hashing](#prefix-sums-and-hashing) | [Open folder ↗](./04_prefix_sums_and_hashing/) |
+| 05 | [Binary search and search on answer](#binary-search-and-search-on-answer) | [Open folder ↗](./05_binary_search/) |
+| 06 | [Sorting, ordering and permutations](#sorting-ordering-and-permutations) | [Open folder ↗](./06_sorting_and_ordering/) |
+| 07 | [Greedy algorithms and intervals](#greedy-algorithms-and-intervals) | [Open folder ↗](./07_greedy_and_intervals/) |
+| 08 | [Dynamic programming and backtracking](#dynamic-programming-and-backtracking) | [Open folder ↗](./08_dynamic_programming_and_backtracking/) |
+| 09 | [Matrices and 2D arrays](#matrices-and-2d-arrays) | [Open folder ↗](./09_matrices_and_2d_arrays/) |
+| 10 | [Stacks and monotonic stacks](#stacks-and-monotonic-stacks) | [Open folder ↗](./10_stacks_and_monotonic_stack/) |
+| 11 | [Advanced structures and mathematical routines](#advanced-structures-and-mathematical-routines) | [Open folder ↗](./11_advanced_structures_and_math/) |
 
-**Collection size:** 145 problems across 11 topics.
+
 
 ---
 
@@ -70,8 +55,8 @@ Browse by problem-solving pattern. Select a **topic** to jump to its tracker, or
 Each topic expands into its problem checklist. Use the two status columns to keep your notes and solving progress up to date.
 
 <a id="array-fundamentals"></a>
-<details>
-<summary><strong>01 · Array Fundamentals</strong> &nbsp; <code>21 problems</code></summary>
+
+**01 · Array Fundamentals**
 
 **Topic notes:** [Open Array Fundamentals notes ↗](./01_fundamentals/)
 
@@ -101,11 +86,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="two-pointers-and-partitioning"></a>
-<details>
-<summary><strong>02 · Two pointers and partitioning</strong> &nbsp; <code>24 problems</code></summary>
+
+**02 · Two pointers and partitioning**
 
 **Topic notes:** [Open Two pointers and partitioning notes ↗](./02_two_pointers_and_partitioning/)
 
@@ -138,11 +123,12 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
+
 
 <a id="sliding-window-and-contiguous-windows"></a>
-<details>
-<summary><strong>03 · Sliding window and contiguous windows</strong> &nbsp; <code>5 problems</code></summary>
+
+**03 · Sliding window and contiguous windows**
 
 **Topic notes:** [Open Sliding window and contiguous windows notes ↗](./03_sliding_window/)
 
@@ -156,11 +142,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="prefix-sums-and-hashing"></a>
-<details>
-<summary><strong>04 · Prefix sums and hashing</strong> &nbsp; <code>17 problems</code></summary>
+
+**04 · Prefix sums and hashing**
 
 **Topic notes:** [Open Prefix sums and hashing notes ↗](./04_prefix_sums_and_hashing/)
 
@@ -186,11 +172,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="binary-search-and-search-on-answer"></a>
-<details>
-<summary><strong>05 · Binary search and search on answer</strong> &nbsp; <code>28 problems</code></summary>
+
+**05 · Binary search and search on answer**
 
 **Topic notes:** [Open Binary search and search on answer notes ↗](./05_binary_search/)
 
@@ -227,11 +213,10 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
 
 <a id="sorting-ordering-and-permutations"></a>
-<details>
-<summary><strong>06 · Sorting, ordering and permutations</strong> &nbsp; <code>14 problems</code></summary>
+
+**06 · Sorting, ordering and permutations**
 
 **Topic notes:** [Open Sorting, ordering and permutations notes ↗](./06_sorting_and_ordering/)
 
@@ -254,11 +239,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="greedy-algorithms-and-intervals"></a>
-<details>
-<summary><strong>07 · Greedy algorithms and intervals</strong> &nbsp; <code>7 problems</code></summary>
+
+**07 · Greedy algorithms and intervals**
 
 **Topic notes:** [Open Greedy algorithms and intervals notes ↗](./07_greedy_and_intervals/)
 
@@ -274,11 +259,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="dynamic-programming-and-backtracking"></a>
-<details>
-<summary><strong>08 · Dynamic programming and backtracking</strong> &nbsp; <code>7 problems</code></summary>
+
+**08 · Dynamic programming and backtracking**
 
 **Topic notes:** [Open Dynamic programming and backtracking notes ↗](./08_dynamic_programming_and_backtracking/)
 
@@ -294,11 +279,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="matrices-and-2d-arrays"></a>
-<details>
-<summary><strong>09 · Matrices and 2D arrays</strong> &nbsp; <code>13 problems</code></summary>
+
+**09 · Matrices and 2D arrays**
 
 **Topic notes:** [Open Matrices and 2D arrays notes ↗](./09_matrices_and_2d_arrays/)
 
@@ -320,11 +305,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="stacks-and-monotonic-stacks"></a>
-<details>
-<summary><strong>10 · Stacks and monotonic stacks</strong> &nbsp; <code>3 problems</code></summary>
+
+**10 · Stacks and monotonic stacks**
 
 **Topic notes:** [Open Stacks and monotonic stacks notes ↗](./10_stacks_and_monotonic_stack/)
 
@@ -336,11 +321,11 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 <a id="advanced-structures-and-mathematical-routines"></a>
-<details>
-<summary><strong>11 · Advanced structures and mathematical routines</strong> &nbsp; <code>6 problems</code></summary>
+
+**11 · Advanced structures and mathematical routines**
 
 **Topic notes:** [Open Advanced structures and mathematical routines notes ↗](./11_advanced_structures_and_math/)
 
@@ -355,7 +340,7 @@ Each topic expands into its problem checklist. Use the two status columns to kee
 
 [↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
-</details>
+
 
 ---
 
