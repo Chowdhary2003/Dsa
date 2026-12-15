@@ -9,8 +9,8 @@
 **Learn · Understand · Implement · Practice · Master**
 
 <p>
-  <img src="https://img.shields.io/badge/Topics-02-2ea44f?style=for-the-badge&logo=bookstack&logoColor=white" />
-  <img src="https://img.shields.io/badge/Problems-13-2563eb?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Topics--2ea44f?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/Problems--2563eb?style=for-the-badge&logo=leetcode&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-Data%20Structures-f59e0b?style=for-the-badge&logo=tree&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-In%20Progress-8b5cf6?style=for-the-badge" />
 </p>
@@ -113,7 +113,7 @@
 
 ### 04 · Validation and Recovery
 
-📂 **[Explore](./04_Validation_and_Recovery)
+📂 **[Explore](./04_Validation_and_Recovery)**
 
 | # | Problem | 📝 Documented | 💻 Solved |
 |:---:|---|:---:|:---:|
@@ -132,7 +132,7 @@
 
 
 
-## 05 · Pair Search and Relationships
+### 05 · Pair Search and Relationships
 
 📂 **[Explore](./05_Search_Pairs_and_Relationships)**
 
