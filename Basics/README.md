@@ -166,6 +166,6 @@
 
 ---
 
-<sub>🌳 Binary Search Tree | Learn · Practice · Improve · Repeat</sub>
+<sub>Basics | Learn · Practice · Improve · Repeat</sub>
 
 </div>
