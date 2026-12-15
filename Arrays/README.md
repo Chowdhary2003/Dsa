@@ -2,15 +2,7 @@
 
 <div align="center">
 
-# Data Structures & Algorithms
-
-### A focused, topic-wise problem-solving workspace
-
-Practice patterns, build intuition, and keep your learning progress in one place.
-
-![Topics](https://img.shields.io/badge/TOPICS-11-2563eb?style=for-the-badge)
-![Problems](https://img.shields.io/badge/PROBLEMS-145-0f766e?style=for-the-badge)
-![Tracker](https://img.shields.io/badge/FORMAT-PROGRESS%20TRACKER-475569?style=for-the-badge)
+# Arrays
 
 </div>
 
@@ -22,19 +14,7 @@ Practice patterns, build intuition, and keep your learning progress in one place
 
 ---
 
-## At a glance
 
-| 11 learning tracks | 145 practice problems | 1 documented | 0 solved |
-|:---:|:---:|:---:|:---:|
-| Organized by technique | Linked to individual notes | Notes started | Ready to track |
-
-> The progress figures above reflect the checkboxes currently marked in this README. Update the **Documented** and **Solved** columns as you work.
-
-## How to use this tracker
-
-1. **Choose a topic** from the index below to jump to its problem list.
-2. **Open a problem note** to review or add your approach, observations, and complexity analysis.
-3. **Update your progress** by changing `☐` to `✅` in the relevant status column.
 
 ### Progress key
 
@@ -73,7 +53,6 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 <a id="problem-tracker"></a>
 ## Problem tracker
 
-Each topic opens into its own compact checklist. Expand a section to access the problem notes and update its progress.
 
 <a id="array-fundamentals"></a>
 <details>
@@ -368,7 +347,5 @@ Each topic opens into its own compact checklist. Expand a section to access the 
 <div align="center">
 
 **Consistency beats intensity. One problem at a time.**
-
-<sub>Keep your notes clear, your solutions deliberate, and your progress visible.</sub>
 
 </div>
