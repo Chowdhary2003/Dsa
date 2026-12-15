@@ -1,45 +1,49 @@
-
-# Arrays
+<a id="top"></a>
 
 <div align="center">
-  
-**A pattern-first roadmap for mastering array problems.**
 
-**11 topics**   ·   **One step at a time**
+# Arrays
+### A Structured Journey Through Array Problems
+
+**Learn · Understand · Implement · Practice · Master**
+
+<p>
+  <img src="https://img.shields.io/badge/Topics--2ea44f?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/Problems--2563eb?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Structures-f59e0b?style=for-the-badge&logo=tree&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-In%20Progress-8b5cf6?style=for-the-badge" />
+</p>
 
 </div>
 
 ---
 
+## 📊 Progress Dashboard
 
-### Progress key
-
-| Mark | Meaning |
-|:---:|---|
-| ✅ | Complete |
-| ☐ | Not yet complete |
-
+| Indicator | Status | Description |
+|:---:|---|---|
+| ⬜ | Pending | Not yet completed |
+| ✅ | Completed | Successfully completed |
+| 📝 | Documented | Approach, observations, and important notes recorded |
+| 💻 | Solved | Problem solved independently |
 
 ---
 
+## 🧭 Topic Navigation
 
-## Topic index
-
-Use the topic links to jump to a checklist, or open its folder to browse the accompanying notes.
-
-| # | Topic | Notes |
-|:--:|---|:--:|
-| **01** | [Array Fundamentals](#array-fundamentals) | [📂 Open Folder](./01_fundamentals/) |
-| **02** | [Two Pointers and Partitioning](#two-pointers-and-partitioning) | [📂 Open Folder](./02_two_pointers_and_partitioning/) |
-| **03** | [Sliding Window and Contiguous Windows](#sliding-window-and-contiguous-windows) | [📂 Open Folder](./03_sliding_window/) |
-| **04** | [Prefix Sums and Hashing](#prefix-sums-and-hashing) | [📂 Open Folder](./04_prefix_sums_and_hashing/) |
-| **05** | [Binary Search and Search on Answer](#binary-search-and-search-on-answer) | [📂 Open Folder](./05_binary_search/) |
-| **06** | [Sorting, Ordering and Permutations](#sorting-ordering-and-permutations) | [📂 Open Folder](./06_sorting_and_ordering/) |
-| **07** | [Greedy Algorithms and Intervals](#greedy-algorithms-and-intervals) | [📂 Open Folder](./07_greedy_and_intervals/) |
-| **08** | [Dynamic Programming and Backtracking](#dynamic-programming-and-backtracking) | [📂 Open Folder](./08_dynamic_programming_and_backtracking/) |
-| **09** | [Matrices and 2D Arrays](#matrices-and-2d-arrays) | [📂 Open Folder](./09_matrices_and_2d_arrays/) |
-| **10** | [Stacks and Monotonic Stacks](#stacks-and-monotonic-stacks) | [📂 Open Folder](./10_stacks_and_monotonic_stack/) |
-| **11** | [Advanced Structures and Mathematical Routines](#advanced-structures-and-mathematical-routines) | [📂 Open Folder](./11_advanced_structures_and_math/) |
+| # | Topic | Folder |
+|:---:|---|:---:|
+| **01** | [Array Fundamentals](#01--array-fundamentals) | [📂 Explore](./01_Array_Fundamentals) |
+| **02** | [Two Pointers and Partitioning](#02--two-pointers-and-partitioning) | [📂 Explore](./02_Two_Pointers_and_Partitioning) |
+| **03** | [Sliding Window and Contiguous Windows](#03--sliding-window-and-contiguous-windows) | [📂 Explore](./03_Sliding_Window_and_Contiguous_Windows) |
+| **04** | [Prefix Sums and Hashing](#04--prefix-sums-and-hashing) | [📂 Explore](./04_Prefix_Sums_and_Hashing) |
+| **05** | [Binary Search and Search on Answer](#05--binary-search-and-search-on-answer) | [📂 Explore](./05_Binary_Search_and_Search_on_Answer) |
+| **06** | [Sorting, Ordering and Permutations](#06--sorting-ordering-and-permutations) | [📂 Explore](./06_Sorting_Ordering_and_Permutations) |
+| **07** | [Greedy Algorithms and Intervals](#07--greedy-algorithms-and-intervals) | [📂 Explore](./07_Greedy_Algorithms_and_Intervals) |
+| **08** | [Dynamic Programming and Backtracking](#08--dynamic-programming-and-backtracking) | [📂 Explore](./08_Dynamic_Programming_and_Backtracking) |
+| **09** | [Matrices and 2D Arrays](#09--matrices-and-2d-arrays) | [📂 Explore](./09_Matrices_and_2D_Arrays) |
+| **10** | [Stacks and Monotonic Stacks](#10--stacks-and-monotonic-stacks) | [📂 Explore](./10_Stacks_and_Monotonic_Stacks) |
+| **11** | [Advanced Structures and Mathematical Routines](#11--advanced-structures-and-mathematical-routines) | [📂 Explore](./11_Advanced_Structures_and_Mathematical_Routines) |
 
 
 ---
