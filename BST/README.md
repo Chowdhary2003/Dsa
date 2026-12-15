@@ -32,6 +32,8 @@ Use the topic links to jump to a checklist, or open its folder to browse the acc
 
 ## Problem tracker
 
+<a id="core-operations"></a>
+
 ### 01 · Core Operations
 
 **Topic notes:** [Open Core Operations notes ↗](./01_Core_Operations)   ·   **8 problems**
@@ -49,6 +51,8 @@ Use the topic links to jump to a checklist, or open its folder to browse the acc
 
 [↑ Back to topic index](#topic-index)   ·   [↑ Back to top](#binary-search-tree-bst)
 
+<a id="order-statistics-and-traversal"></a>
+
 ### 02 · Order Statistics and Traversal
 
 **Topic notes:** [Open Order Statistics and Traversal notes ↗](./02_Order_Statistics_and_Traversal)   ·   **5 problems**
@@ -63,6 +67,8 @@ Use the topic links to jump to a checklist, or open its folder to browse the acc
 
 [↑ Back to topic index](#topic-index)   ·   [↑ Back to top](#binary-search-tree-bst)
 
+<a id="construction-and-conversion"></a>
+
 ### 03 · Construction and Conversion
 
 **Topic notes:** [Open Construction and Conversion notes ↗](./03_Construction_and_Conversion)   ·   **4 problems**
@@ -75,6 +81,8 @@ Use the topic links to jump to a checklist, or open its folder to browse the acc
 | [Merge Two BSTs](./03_Construction_and_Conversion/Merge%202%20Bst.md) | ☐ | ☐ |
 
 [↑ Back to topic index](#topic-index)   ·   [↑ Back to top](#binary-search-tree-bst)
+
+<a id="validation-and-recovery"></a>
 
 ### 04 · Validation and Recovery
 
@@ -89,6 +97,8 @@ Use the topic links to jump to a checklist, or open its folder to browse the acc
 
 [↑ Back to topic index](#topic-index)   ·   [↑ Back to top](#binary-search-tree-bst)
 
+<a id="pair-search-and-relationships"></a>
+
 ### 05 · Pair Search and Relationships
 
 **Topic notes:** [Open Pair Search and Relationships notes ↗](./05_Search_Pairs_and_Relationships)   ·   **3 problems**
@@ -100,6 +110,8 @@ Use the topic links to jump to a checklist, or open its folder to browse the acc
 | [Two Sum IV](./05_Search_Pairs_and_Relationships/Two%20Sum%20IV.md) | ☐ | ☐ |
 
 [↑ Back to topic index](#topic-index)   ·   [↑ Back to top](#binary-search-tree-bst)
+
+<a id="advanced-bst-and-adjacent-binary-tree-problems"></a>
 
 ### 06 · Advanced BST and Adjacent Binary-Tree Problems
 
