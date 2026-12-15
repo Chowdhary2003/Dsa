@@ -4,33 +4,47 @@
 
 # Arrays
 
-</div>
+**A pattern-based problem-solving roadmap**
 
-<div align="center">
+A structured collection of array problems, organized by recurring techniques.
+Use the topic index to navigate, the notes folders to capture what you learn, and the tracker to measure progress.
 
-[Browse topics](#topic-index) · [Open problem tracker](#problem-tracker)
+[Explore topics](#topic-index) &nbsp;·&nbsp; [Open problem tracker](#problem-tracker)
+
+<table>
+  <tr>
+    <td align="center"><strong>145</strong><br><sub>Problems</sub></td>
+    <td align="center"><strong>11</strong><br><sub>Topics</sub></td>
+    <td align="center"><strong>2</strong><br><sub>Progress checkpoints</sub></td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
+## How to use this tracker
 
+1. **Choose a topic** from the index below and open its problem list.
+2. **Open a problem** to study it or add your notes in the corresponding folder.
+3. **Update both statuses** as you work. Documentation and solving are tracked independently.
 
-### Progress key
+## Progress key
 
-| Marker | Meaning |
+| Status | Meaning |
 |:---:|---|
 | ✅ | Complete |
 | ☐ | Not yet complete |
 
-**Documented** tracks whether notes have been written. **Solved** tracks whether the problem has been solved.
+- **Documented** — notes have been written for the problem.
+- **Solved** — the problem has been solved.
 
 ---
 
 <a id="topic-index"></a>
 ## Topic index
 
-Browse the collection by problem-solving pattern. Use **Topic** to jump to a tracker and **Notes** to open the corresponding folder.
+Browse by problem-solving pattern. Select a **topic** to jump to its tracker, or open **notes** to visit that topic’s folder.
 
 | # | Topic | Problems | Notes |
 |:--:|---|--:|:--:|
@@ -46,19 +60,20 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | 10 | [10 · Stacks and monotonic stacks](#stacks-and-monotonic-stacks) | 3 | [Open folder ↗](./10_stacks_and_monotonic_stack/) |
 | 11 | [11 · Advanced structures and mathematical routines](#advanced-structures-and-mathematical-routines) | 6 | [Open folder ↗](./11_advanced_structures_and_math/) |
 
-**Total: 145 problems across 11 topics.**
+**Collection size:** 145 problems across 11 topics.
 
 ---
 
 <a id="problem-tracker"></a>
 ## Problem tracker
 
+Each topic expands into its problem checklist. Use the two status columns to keep your notes and solving progress up to date.
 
 <a id="array-fundamentals"></a>
 <details>
-<summary><strong>01 · 01 · Array Fundamentals</strong> &nbsp; <code>21 problems</code></summary>
+<summary><strong>01 · Array Fundamentals</strong> &nbsp; <code>21 problems</code></summary>
 
-**Notes:** [Open Array Fundamentals notes ↗](./01_fundamentals/)
+**Topic notes:** [Open Array Fundamentals notes ↗](./01_fundamentals/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -84,15 +99,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Smallest Positive missing number](./01_fundamentals/Smallest%20Positive%20missing%20number.md) | ☐ | ☐ |
 | [Wave Array](./01_fundamentals/Wave%20Array.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="two-pointers-and-partitioning"></a>
 <details>
-<summary><strong>02 · 02 · Two pointers and partitioning</strong> &nbsp; <code>24 problems</code></summary>
+<summary><strong>02 · Two pointers and partitioning</strong> &nbsp; <code>24 problems</code></summary>
 
-**Notes:** [Open Two pointers and partitioning notes ↗](./02_two_pointers_and_partitioning/)
+**Topic notes:** [Open Two pointers and partitioning notes ↗](./02_two_pointers_and_partitioning/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -121,15 +136,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Two Sum - Pair with Given Sum](./02_two_pointers_and_partitioning/Two%20Sum%20-%20Pair%20with%20Given%20Sum.md) | ☐ | ☐ |
 | [Union of two sorted arrays](./02_two_pointers_and_partitioning/Union%20of%20two%20sorted%20arrays.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="sliding-window-and-contiguous-windows"></a>
 <details>
-<summary><strong>03 · 03 · Sliding window and contiguous windows</strong> &nbsp; <code>5 problems</code></summary>
+<summary><strong>03 · Sliding window and contiguous windows</strong> &nbsp; <code>5 problems</code></summary>
 
-**Notes:** [Open Sliding window and contiguous windows notes ↗](./03_sliding_window/)
+**Topic notes:** [Open Sliding window and contiguous windows notes ↗](./03_sliding_window/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -139,15 +154,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Subarray with given sum](./03_sliding_window/Subarray%20with%20given%20sum.md) | ☐ | ☐ |
 | [Number of Subarrays with Bounded Maximum](./03_sliding_window/umber%20of%20Subarrays%20with%20Bounded%20Maximum.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="prefix-sums-and-hashing"></a>
 <details>
-<summary><strong>04 · 04 · Prefix sums and hashing</strong> &nbsp; <code>17 problems</code></summary>
+<summary><strong>04 · Prefix sums and hashing</strong> &nbsp; <code>17 problems</code></summary>
 
-**Notes:** [Open Prefix sums and hashing notes ↗](./04_prefix_sums_and_hashing/)
+**Topic notes:** [Open Prefix sums and hashing notes ↗](./04_prefix_sums_and_hashing/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -169,15 +184,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Subarray with 0 sum](./04_prefix_sums_and_hashing/Subarray%20with%200%20sum.md) | ☐ | ☐ |
 | [Subarrays with equal 1s and 0s](./04_prefix_sums_and_hashing/Subarrays%20with%20equal%201s%20and%200s.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="binary-search-and-search-on-answer"></a>
 <details>
-<summary><strong>05 · 05 · Binary search and search on answer</strong> &nbsp; <code>28 problems</code></summary>
+<summary><strong>05 · Binary search and search on answer</strong> &nbsp; <code>28 problems</code></summary>
 
-**Notes:** [Open Binary search and search on answer notes ↗](./05_binary_search/)
+**Topic notes:** [Open Binary search and search on answer notes ↗](./05_binary_search/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -210,15 +225,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Single Element in a Sorted Array](./05_binary_search/Single%20Element%20in%20a%20Sorted%20Array.md) | ☐ | ☐ |
 | [Split Array Largest Sum](./05_binary_search/split%20array%20largest%20sum.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="sorting-ordering-and-permutations"></a>
 <details>
-<summary><strong>06 · 06 · Sorting, ordering and permutations</strong> &nbsp; <code>14 problems</code></summary>
+<summary><strong>06 · Sorting, ordering and permutations</strong> &nbsp; <code>14 problems</code></summary>
 
-**Notes:** [Open Sorting, ordering and permutations notes ↗](./06_sorting_and_ordering/)
+**Topic notes:** [Open Sorting, ordering and permutations notes ↗](./06_sorting_and_ordering/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -237,15 +252,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Selection Sort](./06_sorting_and_ordering/Selection%20Sort.md) | ☐ | ☐ |
 | [Smallest +ve Integer cannot represented as Sum](./06_sorting_and_ordering/Smallest%20%2Bve%20Integer%20cannot%20represented%20as%20Sum.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="greedy-algorithms-and-intervals"></a>
 <details>
-<summary><strong>07 · 07 · Greedy algorithms and intervals</strong> &nbsp; <code>7 problems</code></summary>
+<summary><strong>07 · Greedy algorithms and intervals</strong> &nbsp; <code>7 problems</code></summary>
 
-**Notes:** [Open Greedy algorithms and intervals notes ↗](./07_greedy_and_intervals/)
+**Topic notes:** [Open Greedy algorithms and intervals notes ↗](./07_greedy_and_intervals/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -257,15 +272,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Minimum Platforms](./07_greedy_and_intervals/Minimum%20Platforms.md) | ☐ | ☐ |
 | [Non-Decreasing Array](./07_greedy_and_intervals/Non-Decreasing%20Array.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="dynamic-programming-and-backtracking"></a>
 <details>
-<summary><strong>08 · 08 · Dynamic programming and backtracking</strong> &nbsp; <code>7 problems</code></summary>
+<summary><strong>08 · Dynamic programming and backtracking</strong> &nbsp; <code>7 problems</code></summary>
 
-**Notes:** [Open Dynamic programming and backtracking notes ↗](./08_dynamic_programming_and_backtracking/)
+**Topic notes:** [Open Dynamic programming and backtracking notes ↗](./08_dynamic_programming_and_backtracking/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -277,15 +292,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Pascal's Triangle](./08_dynamic_programming_and_backtracking/Pascal%27s%20Triangle.md) | ☐ | ☐ |
 | [Unique Paths](./08_dynamic_programming_and_backtracking/Unique%20Paths.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="matrices-and-2d-arrays"></a>
 <details>
-<summary><strong>09 · 09 · Matrices and 2D arrays</strong> &nbsp; <code>13 problems</code></summary>
+<summary><strong>09 · Matrices and 2D arrays</strong> &nbsp; <code>13 problems</code></summary>
 
-**Notes:** [Open Matrices and 2D arrays notes ↗](./09_matrices_and_2d_arrays/)
+**Topic notes:** [Open Matrices and 2D arrays notes ↗](./09_matrices_and_2d_arrays/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -303,15 +318,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Sum Of Zeroes](./09_matrices_and_2d_arrays/Sum%20Of%20Zeroes.md) | ☐ | ☐ |
 | [Transpose of Matrix](./09_matrices_and_2d_arrays/Transpose%20of%20Matrix.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="stacks-and-monotonic-stacks"></a>
 <details>
-<summary><strong>10 · 10 · Stacks and monotonic stacks</strong> &nbsp; <code>3 problems</code></summary>
+<summary><strong>10 · Stacks and monotonic stacks</strong> &nbsp; <code>3 problems</code></summary>
 
-**Notes:** [Open Stacks and monotonic stacks notes ↗](./10_stacks_and_monotonic_stack/)
+**Topic notes:** [Open Stacks and monotonic stacks notes ↗](./10_stacks_and_monotonic_stack/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -319,15 +334,15 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Next Greater Element](./10_stacks_and_monotonic_stack/Next%20Greater%20Element.md) | ☐ | ☐ |
 | [Stock span](./10_stacks_and_monotonic_stack/Stock%20span.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
 <a id="advanced-structures-and-mathematical-routines"></a>
 <details>
-<summary><strong>11 · 11 · Advanced structures and mathematical routines</strong> &nbsp; <code>6 problems</code></summary>
+<summary><strong>11 · Advanced structures and mathematical routines</strong> &nbsp; <code>6 problems</code></summary>
 
-**Notes:** [Open Advanced structures and mathematical routines notes ↗](./11_advanced_structures_and_math/)
+**Topic notes:** [Open Advanced structures and mathematical routines notes ↗](./11_advanced_structures_and_math/)
 
 | Problem | Documented | Solved |
 |---|:---:|:---:|
@@ -338,7 +353,7 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 | [Insert Delete GetRandom O(1) - Duplicates allowed](./11_advanced_structures_and_math/Insert%20Delete%20GetRandom%20O%281%29%20-%20Duplicates%20allowed.md) | ☐ | ☐ |
 | [Pow(x, n)](./11_advanced_structures_and_math/Pow%28x%2C%20n%29.md) | ☐ | ☐ |
 
-[↑ Back to topic index](#topic-index) · [↑ Back to top](#top)
+[↑ Back to topic index](#topic-index) &nbsp;·&nbsp; [↑ Back to top](#top)
 
 </details>
 
@@ -347,5 +362,9 @@ Browse the collection by problem-solving pattern. Use **Topic** to jump to a tra
 <div align="center">
 
 **Consistency beats intensity. One problem at a time.**
+
+<sub>Learn the pattern. Write it down. Solve it with confidence.</sub>
+
+[Back to top ↑](#top)
 
 </div>
