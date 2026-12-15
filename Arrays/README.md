@@ -1,41 +1,3 @@
-<div align="center">
-
-<h1>🧩 Array Problem Tracker</h1>
-
-<p><strong>A focused practice roadmap for arrays and core problem-solving patterns.</strong></p>
-
-<p>
-  <img src="https://img.shields.io/badge/PROBLEMS-145-2563EB?style=for-the-badge&labelColor=111827" alt="145 problems">
-  <img src="https://img.shields.io/badge/TOPICS-11-7C3AED?style=for-the-badge&labelColor=111827" alt="11 topics">
-  <img src="https://img.shields.io/badge/DOCUMENTED-1%2F145-0F766E?style=for-the-badge&labelColor=111827" alt="1 of 145 documented">
-  <img src="https://img.shields.io/badge/SOLVED-0%2F145-475569?style=for-the-badge&labelColor=111827" alt="0 of 145 solved">
-</p>
-
-<p>
-  <a href="#topic-index">Explore topics</a> ·
-  <a href="#progress-dashboard">View progress</a> ·
-  <a href="#how-to-use">How to use</a>
-</p>
-
-</div>
-
----
-
-## Progress dashboard
-
-| 📚 Total problems | 🗂️ Topic areas | 📝 Documented | 🎯 Solved |
-|:---:|:---:|:---:|:---:|
-| **145** | **11** | **1 / 145** | **0 / 145** |
-| Across all topics | Techniques and patterns | **0.7% complete** | **0% complete** |
-
-> **Two independent milestones:** document a problem when its notes are ready; mark it solved when you can complete it independently. Either milestone can come first.
-
-## How to use
-
-1. **Choose a topic** from the [topic index](#topic-index).
-2. **Open a problem note** using its title or the topic's notes folder.
-3. **Update Documented** when you have written or organized the notes.
-4. **Update Solved** once you can solve the problem independently.
 
 ### Status guide
 
@@ -67,8 +29,6 @@ Browse by technique. Select a topic to jump to its problem list, or open the not
 ---
 
 ## Problem lists
-
-Each topic opens independently to keep the page easy to scan. Expand a section to view its problems and update the two status columns.
 
 <a id="array-fundamentals"></a>
 <details>
@@ -357,17 +317,3 @@ Each topic opens independently to keep the page easy to scan. Expand a section t
 [↑ Back to topic index](#topic-index)
 
 </details>
-
----
-
-## Keep the tracker accurate
-
-- Keep each problem title and relative link aligned with its note file.
-- Update the dashboard totals whenever problems are added or removed.
-- Maintain **Documented** and **Solved** independently.
-
-<div align="center">
-
-<sub>One problem at a time. Consistent practice over time.</sub>
-
-</div>
