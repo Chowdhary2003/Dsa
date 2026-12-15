@@ -33,11 +33,11 @@
 
 | # | Topic | Folder |
 |:---:|---|:---:|
-| **01** | [Traversals](#01--traversals) | [📂 Explore](./01_Traversals) |
-| **02** | [Level Order And Views](#02--level-order-and-views) | [📂 Explore](./02_Level_Order_and_Views) |
-| **03** | [Properties And DFS](#03--properties-and-dfs) | [📂 Explore](./03_Properties_and_DFS) |
-| **04** | [Construction And Transformation](#04--construction-and-transformation) | [📂 Explore](./04_Construction_and_Transformation) |
-| **05** | [Advanced Patterns](#05--advanced-patterns) | [📂 Explore](./05_Advanced_Patterns) |
+| **01** | [Traversals](#01--traversals) | [📂 Explore](./01-traversals) |
+| **02** | [Level Order And Views](#02--level-order-and-views) | [📂 Explore](./02-level-order-and-views) |
+| **03** | [Properties And DFS](#03--properties-and-dfs) | [📂 Explore](./03-properties-and-dfs) |
+| **04** | [Construction And Transformation](#04--construction-and-transformation) | [📂 Explore](./04-construction-and-transformation) |
+| **05** | [Advanced Patterns](#05--advanced-patterns) | [📂 Explore](./05-advanced-patterns) |
 
 ---
 
