@@ -26,6 +26,9 @@ make it final
 
 - https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet
 
+- https://leetcode.com/
+
+- https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms/
 
 
 A. Arrays, strings and hashing
