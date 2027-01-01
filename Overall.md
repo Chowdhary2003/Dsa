@@ -1,6 +1,6 @@
 <details>
   <summary>
-    
+    Enhance
   </summary>
 
 
@@ -8,13 +8,23 @@
 ```
 complete dsa preparation to crack technical interviews
 
-
 curated, crafted without unnecessary stuff and time waste
+efficient, optimal and effective
 
+
+make it final
 ```
+
+
 
 </details>
 
+
+
+- https://neetcode.io/practice/practice/neetcode250
+
+
+- https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet
 
 
 
@@ -28,6 +38,7 @@ Learn: Hash maps, hash sets, frequency counting, prefix sums, array traversal.
 6. Product of Array Except Self
 7. Longest Consecutive Sequence
 8. Subarray Sum Equals K
+
 B. Two pointers and sliding window
 Learn: Opposite-direction pointers, fast/slow pointers, fixed and variable-size windows.
 1. Valid Palindrome
@@ -38,6 +49,7 @@ Learn: Opposite-direction pointers, fast/slow pointers, fixed and variable-size 
 6. Longest Substring Without Repeating Characters
 7. Longest Repeating Character Replacement
 8. Minimum Window Substring
+
 C. Binary search and matrix problems
 Learn: Search boundaries, rotated arrays, binary search on answer.
 1. Binary Search
@@ -45,6 +57,7 @@ Learn: Search boundaries, rotated arrays, binary search on answer.
 3. Find Minimum in Rotated Sorted Array
 4. Koko Eating Bananas
 5. Search a 2D Matrix
+
 D. Stack, queue and intervals
 Learn: LIFO, monotonic stack, next greater element, interval merging.
 1. Valid Parentheses
@@ -54,6 +67,7 @@ Learn: LIFO, monotonic stack, next greater element, interval merging.
 5. Merge Intervals
 6. Insert Interval
 7. Non-overlapping Intervals
+
 E. Linked lists
 Learn: Pointer manipulation, reversal, fast/slow pointers, dummy nodes.
 1. Reverse Linked List
@@ -62,6 +76,7 @@ Learn: Pointer manipulation, reversal, fast/slow pointers, dummy nodes.
 4. Remove Nth Node From End of List
 5. Reorder List
 6. Add Two Numbers
+
 F. Binary trees and BST
 Learn: Preorder, inorder, postorder, level-order traversal, recursion, BST properties.
 1. Maximum Depth of Binary Tree
@@ -74,11 +89,13 @@ Learn: Preorder, inorder, postorder, level-order traversal, recursion, BST prope
 8. Binary Tree Right Side View
 9. Construct Binary Tree from Preorder and Inorder Traversal
 10. Binary Tree Maximum Path Sum
+
 G. Heaps and priority queues
 Learn: Min heap, max heap, top K elements, two heaps.
 1. Kth Largest Element in an Array
 2. K Closest Points to Origin
 3. Find Median from Data Stream
+
 H. Graphs
 Learn: Graph representation, BFS, DFS, visited sets, topological sorting, union-find, Dijkstra.
 1. Number of Islands
@@ -89,17 +106,20 @@ Learn: Graph representation, BFS, DFS, visited sets, topological sorting, union-
 6. Rotting Oranges
 7. Redundant Connection
 8. Network Delay Time
+
 I. Recursion and backtracking
 Learn: Choose, explore, undo; recursion trees; pruning.
 1. Subsets
 2. Permutations
 3. Combination Sum
 4. Word Search
+
 J. Greedy algorithms
 Learn: Local decisions, sorting-based greedy, maintaining optimal choices.
 1. Jump Game
 2. Gas Station
 3. Partition Labels
+
 K. Dynamic programming
 Learn: State definition, recurrence relations, memoization, tabulation, space optimisation.
 1. Climbing Stairs
@@ -112,6 +132,7 @@ Learn: State definition, recurrence relations, memoization, tabulation, space op
 8. Longest Common Subsequence
 9. Word Break
 10. Partition Equal Subset Sum
+
 L. Tries and bit manipulation
 Learn: Prefix trees, binary representation, bitwise operations.
 1. Implement Trie
@@ -124,6 +145,176 @@ Learn: Prefix trees, binary representation, bitwise operations.
 
 ---
 
+
+# **Complete DSA Preparation Roadmap**
+
+
+## **1. The complete DSA roadmap**
+
+Follow this exact sequence.
+
+**Phase 0 — Programming foundations**
+
+3–5 days
+
+- Time and space complexity
+- Big-O, Big-Theta, Big-Omega
+- Recursion fundamentals
+- STL / Collections / Built-in data structures
+- Sorting fundamentals
+
+**Phase 1 — Arrays and hashing**
+
+1–2 weeks
+
+- Arrays and strings
+- HashMap and HashSet
+- Prefix sums
+- Frequency counting
+- Kadane's algorithm
+- Subarrays and subsequences
+- Two pointers
+- Sliding window
+
+**Phase 2 — Searching and sorting**
+
+1 week
+
+- Binary search
+- Binary search on answer
+- Lower and upper bounds
+- Search in rotated sorted arrays
+- Merge sort and quicksort
+- Intervals and sorting-based problems
+
+**Phase 3 — Linked lists**
+
+4–5 days
+
+- Singly and doubly linked lists
+- Reversal
+- Slow and fast pointers
+- Cycle detection
+- Merge linked lists
+- Intersection
+- LRU cache
+
+**Phase 4 — Stacks and queues**
+
+4–5 days
+
+- Stack and queue
+- Monotonic stack
+- Monotonic queue
+- Next greater/smaller element
+- Balanced parentheses
+- Histogram problems
+- Min stack
+
+**Phase 5 — Recursion and backtracking**
+
+1 week
+
+- Recursion trees
+- Subsets and subsequences
+- Permutations
+- Combinations
+- Combination sum
+- N-Queens
+- Sudoku solver
+- Pruning and optimization
+
+**Phase 6 — Trees and BST**
+
+1–2 weeks
+
+- Binary trees
+- DFS and BFS
+- Preorder, inorder, postorder
+- Level order traversal
+- Height and diameter
+- Balanced binary trees
+- Lowest common ancestor
+- Binary search trees
+- Tree construction
+- Serialization and deserialization
+
+**Phase 7 — Heaps and priority queues**
+
+3–4 days
+
+- Min heap and max heap
+- Top K elements
+- Kth largest/smallest
+- Merge K sorted lists
+- Two heaps
+- Scheduling problems
+
+**Phase 8 — Greedy algorithms**
+
+4–5 days
+
+- Greedy fundamentals
+- Activity selection
+- Interval scheduling
+- Jump game
+- Minimum platforms
+- Job sequencing
+- Meeting room problems
+
+**Phase 9 — Graphs**
+
+1–2 weeks
+
+- Graph representation
+- BFS and DFS
+- Connected components
+- Cycle detection
+- Bipartite graphs
+- Topological sorting
+- Shortest paths
+- Dijkstra
+- Bellman-Ford
+- Floyd-Warshall
+- Disjoint Set Union
+- Minimum spanning trees
+- Prim's and Kruskal's algorithms
+
+**Phase 10 — Dynamic programming**
+
+2–3 weeks
+
+- Memoization and tabulation
+- 1D DP
+- 2D DP
+- Fibonacci pattern
+- Climbing stairs
+- House robber
+- Grid DP
+- Knapsack
+- Subset sum
+- Coin change
+- Longest common subsequence
+- Longest increasing subsequence
+- String DP
+- Partition DP
+- DP on trees
+
+**Phase 11 — Advanced interview patterns**
+
+1 week
+
+- Trie
+- Bit manipulation
+- XOR patterns
+- Math and number theory basics
+- Segment tree fundamentals
+- Fenwick tree fundamentals
+- Advanced binary search
+- Advanced string matching basics
+
+
+---
 
 - OOP concepts
 - DBMS and SQL
